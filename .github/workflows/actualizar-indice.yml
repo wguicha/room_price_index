@@ -1,0 +1,58 @@
+name: Actualizar índice de precios
+
+# Lee la Google Sheet publicada (URL en el secreto LISTINGS_URL), regenera
+# data/precios.json y lo sube si cambió. El push dispara el deploy en Vercel.
+on:
+  schedule:
+    - cron: '17 6 * * 1'   # lunes 06:17 UTC
+    - cron: '17 6 1 * *'   # día 1 de cada mes, cierre mensual
+  workflow_dispatch:        # botón "Run workflow" en la pestaña Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-indice
+  cancel-in-progress: false
+
+jobs:
+  indice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Tests del pipeline
+        run: python -m unittest discover -s pipeline/tests -t .
+
+      - name: Generar data/precios.json desde la hoja
+        env:
+          LISTINGS_URL: ${{ secrets.LISTINGS_URL }}
+        run: |
+          if [ -z "$LISTINGS_URL" ]; then
+            echo "::error::Falta el secreto LISTINGS_URL (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+          python pipeline/build_index.py | tee informe.txt
+          {
+            echo '### Informe del índice'
+            echo '```'
+            cat informe.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Subir si cambió
+        run: |
+          # generatedAt cambia en cada corrida; solo se publica si cambiaron los datos.
+          if git diff --quiet -I '"generatedAt"' -- data/precios.json; then
+            echo "Sin cambios en los datos."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/precios.json
+          git commit -m "Índice: datos actualizados desde la hoja"
+          git push
