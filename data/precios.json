@@ -1,0 +1,467 @@
+{
+  "generatedAt": "2026-11-29T13:52:27Z",
+  "minSample": 5,
+  "currency": "EUR",
+  "cities": {
+    "lisboa": {
+      "month": null,
+      "n": 0,
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "zones": [
+        {
+          "id": "ajuda",
+          "name": "Ajuda",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "alcantara",
+          "name": "Alcântara",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "almada",
+          "name": "Almada",
+          "concelho": "Almada",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "alvalade",
+          "name": "Alvalade",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "amadora",
+          "name": "Amadora",
+          "concelho": "Amadora",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "areeiro",
+          "name": "Areeiro",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "arroios",
+          "name": "Arroios",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "avenidas-novas",
+          "name": "Avenidas Novas",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "beato",
+          "name": "Beato",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "belem",
+          "name": "Belém",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "benfica",
+          "name": "Benfica",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "campo-de-ourique",
+          "name": "Campo de Ourique",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "campolide",
+          "name": "Campolide",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "carnide",
+          "name": "Carnide",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "cascais",
+          "name": "Cascais",
+          "concelho": "Cascais",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "estrela",
+          "name": "Estrela",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "loures",
+          "name": "Loures",
+          "concelho": "Loures",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "lumiar",
+          "name": "Lumiar",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "marvila",
+          "name": "Marvila",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "misericordia",
+          "name": "Misericórdia",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "odivelas",
+          "name": "Odivelas",
+          "concelho": "Odivelas",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "oeiras",
+          "name": "Oeiras",
+          "concelho": "Oeiras",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "olivais",
+          "name": "Olivais",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "parque-das-nacoes",
+          "name": "Parque das Nações",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "penha-de-franca",
+          "name": "Penha de França",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "santa-clara",
+          "name": "Santa Clara",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "santa-maria-maior",
+          "name": "Santa Maria Maior",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "santo-antonio",
+          "name": "Santo António",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "seixal",
+          "name": "Seixal",
+          "concelho": "Seixal",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "sintra",
+          "name": "Sintra",
+          "concelho": "Sintra",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "sao-domingos-de-benfica",
+          "name": "São Domingos de Benfica",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "sao-vicente",
+          "name": "São Vicente",
+          "concelho": "Lisboa",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        }
+      ],
+      "trend": []
+    },
+    "porto": {
+      "month": null,
+      "n": 0,
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "zones": [
+        {
+          "id": "bonfim",
+          "name": "Bonfim",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "campanha",
+          "name": "Campanhã",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "cedofeita",
+          "name": "Cedofeita",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "centro-historico",
+          "name": "Centro Histórico",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "foz",
+          "name": "Foz e Aldoar",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "gondomar",
+          "name": "Gondomar",
+          "concelho": "Gondomar",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "massarelos",
+          "name": "Lordelo do Ouro e Massarelos",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "maia",
+          "name": "Maia",
+          "concelho": "Maia",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "matosinhos",
+          "name": "Matosinhos",
+          "concelho": "Matosinhos",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "paranhos",
+          "name": "Paranhos",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "ramalde",
+          "name": "Ramalde",
+          "concelho": "Porto",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        },
+        {
+          "id": "vila-nova-de-gaia",
+          "name": "Vila Nova de Gaia",
+          "concelho": "Vila Nova de Gaia",
+          "n": 0,
+          "median": null,
+          "p25": null,
+          "p75": null,
+          "billsIncludedShare": null
+        }
+      ],
+      "trend": []
+    }
+  }
+}

@@ -1,0 +1,20 @@
+﻿fecha;ciudad;zona;precio_mes;gastos_incluidos;tipo;fuente;url;notas
+2026-11-02;Lisboa;Arroios;450;si;;idealista;https://x/1;
+03/11/2026;lisboa;anjos;500,00;no;individual;olx;https://x/2;
+2026-11-05;lisboa;ARROIOS;420 €;si;;idealista;https://x/3;
+2026-11-06;lisboa;arroios;600;;suite;uniplaces;https://x/4;
+2026-11-07;lisboa;intendente;480;parcial;;facebook;;
+2026-11-08;lisboa;arroios;380;si;;idealista;;
+2026-11-09;lisboa;arroios;450;si;;idealista;https://x/1/;duplicado del 1
+2026-11-10;lisboa;arroios;900;si;duplo;idealista;;duplo: fuera del índice
+2026-11-02;lisboa;Alvalade;550;si;;idealista;;
+2026-11-03;lisboa;alvalade;520;no;;idealista;;
+2026-11-04;lisboa;alvalade;580;si;;idealista;;
+2026-10-15;lisboa;arroios;400;si;;idealista;;
+2026-10-16;lisboa;arroios;410;si;;idealista;;
+2026-11-11;lisboa;Narnia;400;si;;idealista;;
+2026-11-12;madrid;arroios;400;si;;idealista;;
+2026-11-13;lisboa;arroios;40;si;;idealista;;
+fecha-mala;lisboa;arroios;400;si;;idealista;;
+;;;;;;;;
+2026-11-01;porto;Boavista;400;si;;idealista;;

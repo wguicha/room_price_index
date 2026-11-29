@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "vitest run"
+    "test": "vitest run && npm run test:data",
+    "test:data": "python3 -m unittest discover -s pipeline/tests -t .",
+    "data": "python3 pipeline/build_index.py"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.1.0",
