@@ -1,0 +1,54 @@
+@import '@fontsource-variable/fraunces/index.css';
+@import '@fontsource/instrument-sans/400.css';
+@import '@fontsource/instrument-sans/600.css';
+@import '@fontsource/instrument-sans/700.css';
+
+:root {
+    --ink: #1b2433;
+    --azulejo: #1d4e89;
+    --azulejo-deep: #163c6b;
+    --terracotta: #e2725b;
+    --sand: #f4efe6;
+    --paper: #fbf9f5;
+    --line: #e4ddd0;
+    --muted: #5e6675;
+    --font-display: 'Fraunces Variable', Georgia, serif;
+    --font-body: 'Instrument Sans', system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html,
+body {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+body {
+    color: var(--ink);
+    background: var(--paper);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid var(--terracotta);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
