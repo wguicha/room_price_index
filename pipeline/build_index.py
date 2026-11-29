@@ -22,11 +22,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import io
 import json
+import os
 import re
 import statistics
 import sys
 import unicodedata
+import urllib.request
 from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from decimal import ROUND_HALF_UP, Decimal
@@ -54,14 +57,21 @@ def normalize(text: str) -> str:
     return re.sub(r"[\s\-_]+", " ", text.lower()).strip()
 
 
-def read_rows(path: Path) -> list[dict[str, str]]:
+def read_text(source: Path | str) -> str:
+    """Contenido de un CSV local o de una URL (p. ej. la Google Sheet publicada como CSV)."""
+    if isinstance(source, str) and source.startswith(("http://", "https://", "file://")):
+        with urllib.request.urlopen(source, timeout=60) as resp:
+            return resp.read().decode("utf-8-sig")
+    return Path(source).read_text(encoding="utf-8-sig")
+
+
+def read_rows(source: Path | str) -> list[dict[str, str]]:
     """Lee un CSV detectando ; o , y tolerando el BOM que pone Excel."""
-    with path.open(encoding="utf-8-sig", newline="") as f:
-        sample = f.read(4096)
-        f.seek(0)
-        delimiter = ";" if sample.split("\n", 1)[0].count(";") >= sample.split("\n", 1)[0].count(",") else ","
-        reader = csv.DictReader(f, delimiter=delimiter)
-        return [{(k or "").strip().lower(): (v or "").strip() for k, v in row.items()} for row in reader]
+    text = read_text(source)
+    header = text.split("\n", 1)[0]
+    delimiter = ";" if header.count(";") >= header.count(",") else ","
+    reader = csv.DictReader(io.StringIO(text, newline=""), delimiter=delimiter)
+    return [{(k or "").strip().lower(): (v or "").strip() for k, v in row.items()} for row in reader]
 
 
 @dataclass
@@ -134,11 +144,11 @@ class Report:
     errors: list[str] = field(default_factory=list)
 
 
-def load_listings(path: Path, lookup: dict[tuple[str, str], str]) -> tuple[list[Listing], Report]:
+def load_listings(source: Path | str, lookup: dict[tuple[str, str], str]) -> tuple[list[Listing], Report]:
     report = Report()
     listings: list[Listing] = []
     seen: set[tuple[str, str]] = set()
-    for line, row in enumerate(read_rows(path), start=2):  # línea 1 es la cabecera
+    for line, row in enumerate(read_rows(source), start=2):  # línea 1 es la cabecera
         if not any(row.values()):
             continue
         report.total += 1
@@ -253,7 +263,11 @@ def build_index(listings: list[Listing], zones: dict[str, Zone], generated_at: s
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    parser.add_argument("--listings", type=Path, default=DATA / "anuncios.csv")
+    parser.add_argument(
+        "--listings",
+        default=os.environ.get("LISTINGS_URL") or str(DATA / "anuncios.csv"),
+        help="ruta o URL del CSV de anuncios (por defecto $LISTINGS_URL o data/anuncios.csv)",
+    )
     parser.add_argument("--zones", type=Path, default=DATA / "zonas.csv")
     parser.add_argument("--out", type=Path, default=DATA / "precios.json")
     parser.add_argument("--check", action="store_true", help="solo valida, no escribe el JSON")
