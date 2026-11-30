@@ -8,9 +8,11 @@ interface Props {
     langLabel: string;
     /** Subruta actual (p. ej. '/lisboa') para que el cambio de idioma no te saque de la página. */
     subpath?: string;
+    /** Texto del aviso de datos de demostración; si viene, se muestra una franja bajo la cabecera. */
+    demoBanner?: string;
 }
 
-export default function SiteHeader({ tagline, current, langLabel, subpath = '' }: Props) {
+export default function SiteHeader({ tagline, current, langLabel, subpath = '', demoBanner }: Props) {
     return (
         <header className={styles.header}>
             <div className={styles.headerInner}>
@@ -33,6 +35,11 @@ export default function SiteHeader({ tagline, current, langLabel, subpath = '' }
                     ))}
                 </nav>
             </div>
+            {demoBanner && (
+                <p className={styles.demoBanner} role="status">
+                    {demoBanner}
+                </p>
+            )}
         </header>
     );
 }

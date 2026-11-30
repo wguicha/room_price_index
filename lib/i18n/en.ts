@@ -6,6 +6,7 @@ const dict: Dictionary = {
         description:
             'Real room rental prices in Lisbon and Porto, neighbourhood by neighbourhood, plus practical guides to renting a room in Portugal.',
     },
+    demoBanner: 'Demo data: these prices are made up and only used to test the site.',
     tagline: 'Room prices, neighbourhood by neighbourhood',
     langLabel: 'Language',
     hero: {

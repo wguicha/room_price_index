@@ -66,7 +66,7 @@ export default function CityPage({ params }: { params: Params }) {
 
     return (
         <>
-            <SiteHeader tagline={dict.tagline} current={lang} langLabel={dict.langLabel} subpath={`/${city}`} />
+            <SiteHeader tagline={dict.tagline} current={lang} langLabel={dict.langLabel} demoBanner={PRICE_INDEX.demo ? dict.demoBanner : undefined} subpath={`/${city}`} />
             <main className={site.main}>
                 <nav className={styles.breadcrumb} aria-label="breadcrumb">
                     <Link href={`/${lang}`}>{t.breadcrumbHome}</Link> / {cityName}

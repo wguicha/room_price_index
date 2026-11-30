@@ -31,6 +31,8 @@ export interface CityIndex {
 
 export interface PriceIndex {
     generatedAt: string;
+    /** true cuando el índice se generó con anuncios inventados (pipeline/make_demo_data.py). */
+    demo?: boolean;
     minSample: number;
     currency: string;
     cities: Record<CityId, CityIndex>;
@@ -38,6 +40,17 @@ export interface PriceIndex {
 
 export const PRICE_INDEX = raw as PriceIndex;
 
+assertNotDemoInProduction(PRICE_INDEX, process.env.VERCEL_ENV);
+
+/** Frena el build si datos de demostración llegan al despliegue de producción. */
+export function assertNotDemoInProduction(index: PriceIndex, vercelEnv: string | undefined): void {
+    if (index.demo && vercelEnv === 'production') {
+        throw new Error(
+            'data/precios.json tiene datos de demostración (demo: true) y no se puede publicar en producción. ' +
+                'Regenera el índice con datos reales: python pipeline/build_index.py',
+        );
+    }
+}
 export function getCityIndex(city: CityId, index: PriceIndex = PRICE_INDEX): CityIndex {
     return index.cities[city];
 }

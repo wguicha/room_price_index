@@ -6,6 +6,7 @@ const dict: Dictionary = {
         description:
             'Preços reais de quartos para arrendar em Lisboa e no Porto, por bairro, e guias práticos para arrendar sem surpresas.',
     },
+    demoBanner: 'Dados de demonstração: estes preços são inventados e servem apenas para testar o site.',
     tagline: 'Preços de quartos, bairro a bairro',
     langLabel: 'Idioma',
     hero: {

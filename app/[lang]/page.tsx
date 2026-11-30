@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { fill, formatEuros, getCityIndex } from '@/lib/priceIndex';
+import { fill, formatEuros, getCityIndex, PRICE_INDEX } from '@/lib/priceIndex';
 import SiteHeader from '@/components/Site/SiteHeader';
 import SiteFooter from '@/components/Site/SiteFooter';
 import { CITIES, CITY_IDS } from '@/lib/cities';
@@ -49,7 +49,7 @@ export default function LangPage({ params }: { params: { lang: string } }) {
 
     return (
         <>
-            <SiteHeader tagline={dict.tagline} current={lang} langLabel={dict.langLabel} />
+            <SiteHeader tagline={dict.tagline} current={lang} langLabel={dict.langLabel} demoBanner={PRICE_INDEX.demo ? dict.demoBanner : undefined} />
             <main className={styles.main}>
                 <section className={styles.hero}>
                     <p className={styles.eyebrow}>{dict.hero.eyebrow}</p>

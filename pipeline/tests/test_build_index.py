@@ -129,6 +129,13 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(report.errors, [])
         self.assertEqual([(l.zone_id, l.price) for l in listings], [("arroios", 480), ("massarelos", 390)])
 
+    def test_demo_flag(self):
+        self.assertFalse(self.index["demo"])
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "x.json"
+            main(["--listings", str(FIXTURES / "anuncios.csv"), "--out", str(out), "--demo"])
+            self.assertTrue(json.loads(out.read_text(encoding="utf-8"))["demo"])
+
     def test_strict_mode_fails_on_errors(self):
         with tempfile.TemporaryDirectory() as tmp:
             code = main(["--listings", str(FIXTURES / "anuncios.csv"), "--out", str(Path(tmp) / "x.json"), "--strict"])

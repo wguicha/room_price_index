@@ -1,5 +1,6 @@
 export interface Dictionary {
     meta: { title: string; description: string };
+    demoBanner: string;
     tagline: string;
     langLabel: string;
     hero: {

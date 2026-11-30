@@ -6,6 +6,7 @@ const dict: Dictionary = {
         description:
             'Precios reales de habitaciones (quartos) en alquiler en Lisboa y Oporto, por barrio, y guías prácticas para alquilar sin sorpresas.',
     },
+    demoBanner: 'Datos de demostración: estos precios son inventados y solo sirven para probar el sitio.',
     tagline: 'Precios de habitaciones, barrio a barrio',
     langLabel: 'Idioma',
     hero: {

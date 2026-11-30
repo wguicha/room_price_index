@@ -1,24 +1,105 @@
 {
-  "generatedAt": "2026-11-30T12:51:47Z",
+  "generatedAt": "2026-11-30T16:40:40Z",
+  "demo": true,
   "minSample": 5,
   "currency": "EUR",
   "cities": {
     "lisboa": {
       "month": "2026-11",
-      "n": 5,
-      "median": 630,
-      "p25": 400,
-      "p75": 650,
+      "n": 82,
+      "median": 565,
+      "p25": 480,
+      "p75": 625,
       "zones": [
+        {
+          "id": "santo-antonio",
+          "name": "Santo António",
+          "concelho": "Lisboa",
+          "n": 7,
+          "median": 680,
+          "p25": 630,
+          "p75": 698,
+          "billsIncludedShare": 0.86
+        },
+        {
+          "id": "misericordia",
+          "name": "Misericórdia",
+          "concelho": "Lisboa",
+          "n": 6,
+          "median": 623,
+          "p25": 613,
+          "p75": 670,
+          "billsIncludedShare": 0.33
+        },
+        {
+          "id": "alvalade",
+          "name": "Alvalade",
+          "concelho": "Lisboa",
+          "n": 8,
+          "median": 608,
+          "p25": 580,
+          "p75": 618,
+          "billsIncludedShare": 0.57
+        },
+        {
+          "id": "avenidas-novas",
+          "name": "Avenidas Novas",
+          "concelho": "Lisboa",
+          "n": 12,
+          "median": 578,
+          "p25": 558,
+          "p75": 643,
+          "billsIncludedShare": 0.67
+        },
         {
           "id": "arroios",
           "name": "Arroios",
           "concelho": "Lisboa",
+          "n": 15,
+          "median": 570,
+          "p25": 478,
+          "p75": 640,
+          "billsIncludedShare": 0.54
+        },
+        {
+          "id": "areeiro",
+          "name": "Areeiro",
+          "concelho": "Lisboa",
+          "n": 6,
+          "median": 558,
+          "p25": 551,
+          "p75": 586,
+          "billsIncludedShare": 0.67
+        },
+        {
+          "id": "benfica",
+          "name": "Benfica",
+          "concelho": "Lisboa",
+          "n": 7,
+          "median": 540,
+          "p25": 470,
+          "p75": 565,
+          "billsIncludedShare": 0.8
+        },
+        {
+          "id": "penha-de-franca",
+          "name": "Penha de França",
+          "concelho": "Lisboa",
+          "n": 10,
+          "median": 498,
+          "p25": 476,
+          "p75": 535,
+          "billsIncludedShare": 0.67
+        },
+        {
+          "id": "amadora",
+          "name": "Amadora",
+          "concelho": "Amadora",
           "n": 5,
-          "median": 630,
+          "median": 405,
           "p25": 400,
-          "p75": 650,
-          "billsIncludedShare": 1.0
+          "p75": 415,
+          "billsIncludedShare": 0.6
         },
         {
           "id": "ajuda",
@@ -44,51 +125,11 @@
           "id": "almada",
           "name": "Almada",
           "concelho": "Almada",
-          "n": 0,
+          "n": 3,
           "median": null,
           "p25": null,
           "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "alvalade",
-          "name": "Alvalade",
-          "concelho": "Lisboa",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "amadora",
-          "name": "Amadora",
-          "concelho": "Amadora",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "areeiro",
-          "name": "Areeiro",
-          "concelho": "Lisboa",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "avenidas-novas",
-          "name": "Avenidas Novas",
-          "concelho": "Lisboa",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
+          "billsIncludedShare": 1.0
         },
         {
           "id": "beato",
@@ -103,16 +144,6 @@
         {
           "id": "belem",
           "name": "Belém",
-          "concelho": "Lisboa",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "benfica",
-          "name": "Benfica",
           "concelho": "Lisboa",
           "n": 0,
           "median": null,
@@ -184,25 +215,15 @@
           "id": "lumiar",
           "name": "Lumiar",
           "concelho": "Lisboa",
-          "n": 0,
+          "n": 3,
           "median": null,
           "p25": null,
           "p75": null,
-          "billsIncludedShare": null
+          "billsIncludedShare": 1.0
         },
         {
           "id": "marvila",
           "name": "Marvila",
-          "concelho": "Lisboa",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "misericordia",
-          "name": "Misericórdia",
           "concelho": "Lisboa",
           "n": 0,
           "median": null,
@@ -251,16 +272,6 @@
           "billsIncludedShare": null
         },
         {
-          "id": "penha-de-franca",
-          "name": "Penha de França",
-          "concelho": "Lisboa",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
           "id": "santa-clara",
           "name": "Santa Clara",
           "concelho": "Lisboa",
@@ -273,16 +284,6 @@
         {
           "id": "santa-maria-maior",
           "name": "Santa Maria Maior",
-          "concelho": "Lisboa",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "santo-antonio",
-          "name": "Santo António",
           "concelho": "Lisboa",
           "n": 0,
           "median": null,
@@ -333,52 +334,97 @@
       ],
       "trend": [
         {
+          "month": "2026-06",
+          "n": 87,
+          "median": 515
+        },
+        {
+          "month": "2026-07",
+          "n": 88,
+          "median": 535
+        },
+        {
+          "month": "2026-08",
+          "n": 83,
+          "median": 535
+        },
+        {
+          "month": "2026-09",
+          "n": 91,
+          "median": 580
+        },
+        {
+          "month": "2026-10",
+          "n": 91,
+          "median": 555
+        },
+        {
           "month": "2026-11",
-          "n": 5,
-          "median": 630
+          "n": 82,
+          "median": 565
         }
       ]
     },
     "porto": {
-      "month": null,
-      "n": 0,
-      "median": null,
-      "p25": null,
-      "p75": null,
+      "month": "2026-11",
+      "n": 47,
+      "median": 480,
+      "p25": 448,
+      "p75": 523,
       "zones": [
-        {
-          "id": "bonfim",
-          "name": "Bonfim",
-          "concelho": "Porto",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "campanha",
-          "name": "Campanhã",
-          "concelho": "Porto",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
         {
           "id": "cedofeita",
           "name": "Cedofeita",
           "concelho": "Porto",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
+          "n": 11,
+          "median": 495,
+          "p25": 458,
+          "p75": 585,
+          "billsIncludedShare": 0.71
         },
         {
           "id": "centro-historico",
           "name": "Centro Histórico",
+          "concelho": "Porto",
+          "n": 12,
+          "median": 485,
+          "p25": 470,
+          "p75": 668,
+          "billsIncludedShare": 0.88
+        },
+        {
+          "id": "massarelos",
+          "name": "Lordelo do Ouro e Massarelos",
+          "concelho": "Porto",
+          "n": 5,
+          "median": 485,
+          "p25": 485,
+          "p75": 495,
+          "billsIncludedShare": 0.4
+        },
+        {
+          "id": "paranhos",
+          "name": "Paranhos",
+          "concelho": "Porto",
+          "n": 8,
+          "median": 458,
+          "p25": 395,
+          "p75": 519,
+          "billsIncludedShare": 0.67
+        },
+        {
+          "id": "bonfim",
+          "name": "Bonfim",
+          "concelho": "Porto",
+          "n": 9,
+          "median": 445,
+          "p25": 425,
+          "p75": 490,
+          "billsIncludedShare": 0.88
+        },
+        {
+          "id": "campanha",
+          "name": "Campanhã",
           "concelho": "Porto",
           "n": 0,
           "median": null,
@@ -407,16 +453,6 @@
           "billsIncludedShare": null
         },
         {
-          "id": "massarelos",
-          "name": "Lordelo do Ouro e Massarelos",
-          "concelho": "Porto",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
-        },
-        {
           "id": "maia",
           "name": "Maia",
           "concelho": "Maia",
@@ -430,21 +466,11 @@
           "id": "matosinhos",
           "name": "Matosinhos",
           "concelho": "Matosinhos",
-          "n": 0,
+          "n": 2,
           "median": null,
           "p25": null,
           "p75": null,
-          "billsIncludedShare": null
-        },
-        {
-          "id": "paranhos",
-          "name": "Paranhos",
-          "concelho": "Porto",
-          "n": 0,
-          "median": null,
-          "p25": null,
-          "p75": null,
-          "billsIncludedShare": null
+          "billsIncludedShare": 1.0
         },
         {
           "id": "ramalde",
@@ -467,7 +493,38 @@
           "billsIncludedShare": null
         }
       ],
-      "trend": []
+      "trend": [
+        {
+          "month": "2026-06",
+          "n": 46,
+          "median": 435
+        },
+        {
+          "month": "2026-07",
+          "n": 47,
+          "median": 425
+        },
+        {
+          "month": "2026-08",
+          "n": 47,
+          "median": 450
+        },
+        {
+          "month": "2026-09",
+          "n": 49,
+          "median": 480
+        },
+        {
+          "month": "2026-10",
+          "n": 47,
+          "median": 475
+        },
+        {
+          "month": "2026-11",
+          "n": 47,
+          "median": 480
+        }
+      ]
     }
   }
 }

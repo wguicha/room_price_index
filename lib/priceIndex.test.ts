@@ -1,5 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { fill, formatMonth, rangeScale, splitZones, type CityIndex, type ZoneStats } from './priceIndex';
+import {
+    assertNotDemoInProduction,
+    fill,
+    formatMonth,
+    rangeScale,
+    splitZones,
+    type CityIndex,
+    type PriceIndex,
+    type ZoneStats,
+} from './priceIndex';
 
 const zone = (id: string, n: number, median: number | null, p25: number | null, p75: number | null): ZoneStats => ({
     id,
@@ -41,5 +50,13 @@ describe('priceIndex', () => {
         expect(formatMonth('2026-11', 'pt-PT')).toBe('novembro de 2026');
         expect(formatMonth('2026-11', 'es-ES')).toBe('noviembre de 2026');
         expect(formatMonth('2026-11', 'en')).toBe('November 2026');
+    });
+
+    it('bloquea los datos de demostración solo en producción', () => {
+        const demo = { demo: true } as PriceIndex;
+        expect(() => assertNotDemoInProduction(demo, 'production')).toThrow(/demostración/);
+        expect(() => assertNotDemoInProduction(demo, 'preview')).not.toThrow();
+        expect(() => assertNotDemoInProduction(demo, undefined)).not.toThrow();
+        expect(() => assertNotDemoInProduction({ demo: false } as PriceIndex, 'production')).not.toThrow();
     });
 });

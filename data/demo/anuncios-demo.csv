@@ -1,0 +1,876 @@
+fecha;ciudad;zona;precio_mes;gastos_incluidos;tipo;fuente;url;notas
+2026-06-14;lisboa;Santo António;770;no;;olx;https://demo.invalid/lisboa/1;DEMO
+2026-06-25;lisboa;Santo António;820;si;suite;idealista;https://demo.invalid/lisboa/2;DEMO
+2026-06-04;lisboa;Santo António;550;si;;uniplaces;https://demo.invalid/lisboa/3;DEMO
+2026-06-12;lisboa;Santo António;585;;;imovirtual;https://demo.invalid/lisboa/4;DEMO
+2026-06-18;lisboa;Santo António;640;si;suite;imovirtual;https://demo.invalid/lisboa/5;DEMO
+2026-06-19;lisboa;Santo António;805;si;;facebook;https://demo.invalid/lisboa/6;DEMO
+2026-06-19;lisboa;Santo António;615;si;;idealista;https://demo.invalid/lisboa/7;DEMO
+2026-06-17;lisboa;Santo António;705;si;;imovirtual;https://demo.invalid/lisboa/8;DEMO
+2026-06-25;lisboa;Avenidas Novas;675;si;;idealista;https://demo.invalid/lisboa/9;DEMO
+2026-06-23;lisboa;Avenidas Novas;945;no;duplo;olx;https://demo.invalid/lisboa/10;DEMO
+2026-06-22;lisboa;Avenidas Novas;450;si;;olx;https://demo.invalid/lisboa/11;DEMO
+2026-06-23;lisboa;Avenidas Novas;600;si;;imovirtual;https://demo.invalid/lisboa/12;DEMO
+2026-06-02;lisboa;Avenidas Novas;550;si;;custojusto;https://demo.invalid/lisboa/13;DEMO
+2026-06-23;lisboa;Avenidas Novas;900;si;duplo;olx;https://demo.invalid/lisboa/14;DEMO
+2026-06-22;lisboa;Avenidas Novas;580;parcial;;imovirtual;https://demo.invalid/lisboa/15;DEMO
+2026-06-17;lisboa;Avenidas Novas;700;si;;idealista;https://demo.invalid/lisboa/16;DEMO
+2026-06-03;lisboa;Avenidas Novas;1065;no;duplo;olx;https://demo.invalid/lisboa/17;DEMO
+2026-06-18;lisboa;Avenidas Novas;500;parcial;;idealista;https://demo.invalid/lisboa/18;DEMO
+2026-06-02;lisboa;Avenidas Novas;540;no;;imovirtual;https://demo.invalid/lisboa/19;DEMO
+2026-06-11;lisboa;Avenidas Novas;600;no;;custojusto;https://demo.invalid/lisboa/20;DEMO
+2026-06-24;lisboa;Avenidas Novas;700;parcial;;olx;https://demo.invalid/lisboa/21;DEMO
+2026-06-03;lisboa;Avenidas Novas;680;si;;idealista;https://demo.invalid/lisboa/22;DEMO
+2026-06-14;lisboa;Misericórdia;805;si;suite;idealista;https://demo.invalid/lisboa/23;DEMO
+2026-06-12;lisboa;Misericórdia;520;parcial;;idealista;https://demo.invalid/lisboa/24;DEMO
+2026-06-15;lisboa;Misericórdia;590;si;;idealista;https://demo.invalid/lisboa/25;DEMO
+2026-06-06;lisboa;Misericórdia;590;si;;olx;https://demo.invalid/lisboa/26;DEMO
+2026-06-08;lisboa;Misericórdia;630;no;;idealista;https://demo.invalid/lisboa/27;DEMO
+2026-06-27;lisboa;Misericórdia;495;si;;uniplaces;https://demo.invalid/lisboa/28;DEMO
+2026-06-17;lisboa;Alvalade;565;parcial;;idealista;https://demo.invalid/lisboa/29;DEMO
+2026-06-14;lisboa;Alvalade;610;si;;idealista;https://demo.invalid/lisboa/30;DEMO
+2026-06-15;lisboa;Alvalade;500;si;;imovirtual;https://demo.invalid/lisboa/31;DEMO
+2026-06-15;lisboa;Alvalade;475;si;;olx;https://demo.invalid/lisboa/32;DEMO
+2026-06-14;lisboa;Alvalade;800;si;suite;uniplaces;https://demo.invalid/lisboa/33;DEMO
+2026-06-26;lisboa;Alvalade;495;si;;idealista;https://demo.invalid/lisboa/34;DEMO
+2026-06-24;lisboa;Alvalade;455;si;;imovirtual;https://demo.invalid/lisboa/35;DEMO
+2026-06-26;lisboa;Alvalade;565;si;;imovirtual;https://demo.invalid/lisboa/36;DEMO
+2026-06-24;lisboa;Alvalade;635;no;;uniplaces;https://demo.invalid/lisboa/37;DEMO
+2026-06-27;lisboa;Alvalade;545;si;;imovirtual;https://demo.invalid/lisboa/38;DEMO
+2026-06-25;lisboa;Areeiro;450;si;;idealista;https://demo.invalid/lisboa/39;DEMO
+2026-06-04;lisboa;Areeiro;485;no;;custojusto;https://demo.invalid/lisboa/40;DEMO
+2026-06-15;lisboa;Areeiro;935;no;duplo;uniplaces;https://demo.invalid/lisboa/41;DEMO
+2026-06-20;lisboa;Areeiro;445;si;;olx;https://demo.invalid/lisboa/42;DEMO
+2026-06-12;lisboa;Areeiro;545;parcial;;uniplaces;https://demo.invalid/lisboa/43;DEMO
+2026-06-27;lisboa;Areeiro;780;si;duplo;facebook;https://demo.invalid/lisboa/44;DEMO
+2026-06-11;lisboa;Areeiro;585;si;;idealista;https://demo.invalid/lisboa/45;DEMO
+2026-06-01;lisboa;Areeiro;505;si;;imovirtual;https://demo.invalid/lisboa/46;DEMO
+2026-06-20;lisboa;Arroios;530;si;;idealista;https://demo.invalid/lisboa/47;DEMO
+2026-06-21;lisboa;Arroios;465;si;;imovirtual;https://demo.invalid/lisboa/48;DEMO
+2026-06-08;lisboa;Arroios;480;no;;uniplaces;https://demo.invalid/lisboa/49;DEMO
+2026-06-22;lisboa;Arroios;425;no;;olx;https://demo.invalid/lisboa/50;DEMO
+2026-06-05;lisboa;Arroios;490;si;;idealista;https://demo.invalid/lisboa/51;DEMO
+2026-06-11;lisboa;Arroios;500;si;;uniplaces;https://demo.invalid/lisboa/52;DEMO
+2026-06-21;lisboa;Arroios;590;parcial;;olx;https://demo.invalid/lisboa/53;DEMO
+2026-06-24;lisboa;Arroios;555;si;suite;uniplaces;https://demo.invalid/lisboa/54;DEMO
+2026-06-02;lisboa;Arroios;615;;suite;uniplaces;https://demo.invalid/lisboa/55;DEMO
+2026-06-12;lisboa;Arroios;655;;;idealista;https://demo.invalid/lisboa/56;DEMO
+2026-06-12;lisboa;Arroios;360;si;;uniplaces;https://demo.invalid/lisboa/57;DEMO
+2026-06-06;lisboa;Arroios;530;no;;idealista;https://demo.invalid/lisboa/58;DEMO
+2026-06-27;lisboa;Arroios;430;si;;imovirtual;https://demo.invalid/lisboa/59;DEMO
+2026-06-12;lisboa;Arroios;615;si;suite;imovirtual;https://demo.invalid/lisboa/60;DEMO
+2026-06-23;lisboa;Penha de França;475;si;;custojusto;https://demo.invalid/lisboa/61;DEMO
+2026-06-17;lisboa;Penha de França;435;no;;uniplaces;https://demo.invalid/lisboa/62;DEMO
+2026-06-24;lisboa;Penha de França;455;si;;olx;https://demo.invalid/lisboa/63;DEMO
+2026-06-10;lisboa;Penha de França;490;si;;imovirtual;https://demo.invalid/lisboa/64;DEMO
+2026-06-14;lisboa;Penha de França;475;si;;olx;https://demo.invalid/lisboa/65;DEMO
+2026-06-18;lisboa;Penha de França;460;si;;idealista;https://demo.invalid/lisboa/66;DEMO
+2026-06-21;lisboa;Penha de França;550;no;suite;imovirtual;https://demo.invalid/lisboa/67;DEMO
+2026-06-20;lisboa;Penha de França;420;no;;idealista;https://demo.invalid/lisboa/68;DEMO
+2026-06-27;lisboa;Penha de França;440;no;;imovirtual;https://demo.invalid/lisboa/69;DEMO
+2026-06-16;lisboa;Penha de França;435;parcial;;idealista;https://demo.invalid/lisboa/70;DEMO
+2026-06-27;lisboa;Penha de França;420;si;;custojusto;https://demo.invalid/lisboa/71;DEMO
+2026-06-16;lisboa;Benfica;495;no;;imovirtual;https://demo.invalid/lisboa/72;DEMO
+2026-06-17;lisboa;Benfica;430;si;;imovirtual;https://demo.invalid/lisboa/73;DEMO
+2026-06-13;lisboa;Benfica;760;si;suite;idealista;https://demo.invalid/lisboa/74;DEMO
+2026-06-12;lisboa;Benfica;455;no;suite;imovirtual;https://demo.invalid/lisboa/75;DEMO
+2026-06-05;lisboa;Benfica;515;si;;custojusto;https://demo.invalid/lisboa/76;DEMO
+2026-06-27;lisboa;Benfica;420;si;;imovirtual;https://demo.invalid/lisboa/77;DEMO
+2026-06-21;lisboa;Benfica;540;si;suite;imovirtual;https://demo.invalid/lisboa/78;DEMO
+2026-06-10;lisboa;Benfica;755;si;duplo;uniplaces;https://demo.invalid/lisboa/79;DEMO
+2026-06-14;lisboa;Lumiar;490;si;;uniplaces;https://demo.invalid/lisboa/80;DEMO
+2026-06-21;lisboa;Lumiar;485;;;uniplaces;https://demo.invalid/lisboa/81;DEMO
+2026-06-21;lisboa;Lumiar;490;si;;imovirtual;https://demo.invalid/lisboa/82;DEMO
+2026-06-21;lisboa;Lumiar;450;no;;olx;https://demo.invalid/lisboa/83;DEMO
+2026-06-25;lisboa;Lumiar;570;si;suite;idealista;https://demo.invalid/lisboa/84;DEMO
+2026-06-25;lisboa;Lumiar;555;si;;olx;https://demo.invalid/lisboa/85;DEMO
+2026-06-07;lisboa;Amadora;355;si;;idealista;https://demo.invalid/lisboa/86;DEMO
+2026-06-22;lisboa;Amadora;680;si;duplo;imovirtual;https://demo.invalid/lisboa/87;DEMO
+2026-06-19;lisboa;Amadora;365;si;;idealista;https://demo.invalid/lisboa/88;DEMO
+2026-06-08;lisboa;Amadora;385;;;olx;https://demo.invalid/lisboa/89;DEMO
+2026-06-20;lisboa;Amadora;360;si;;olx;https://demo.invalid/lisboa/90;DEMO
+2026-06-26;lisboa;Amadora;445;si;suite;olx;https://demo.invalid/lisboa/91;DEMO
+2026-06-13;lisboa;Amadora;280;si;;custojusto;https://demo.invalid/lisboa/92;DEMO
+2026-06-21;lisboa;Almada;600;no;suite;uniplaces;https://demo.invalid/lisboa/93;DEMO
+2026-06-17;lisboa;Almada;455;si;;olx;https://demo.invalid/lisboa/94;DEMO
+2026-06-18;porto;Centro Histórico;450;parcial;;idealista;https://demo.invalid/porto/95;DEMO
+2026-06-21;porto;Centro Histórico;485;si;;custojusto;https://demo.invalid/porto/96;DEMO
+2026-06-05;porto;Centro Histórico;675;si;duplo;imovirtual;https://demo.invalid/porto/97;DEMO
+2026-06-22;porto;Centro Histórico;490;no;;imovirtual;https://demo.invalid/porto/98;DEMO
+2026-06-24;porto;Centro Histórico;500;si;;idealista;https://demo.invalid/porto/99;DEMO
+2026-06-05;porto;Centro Histórico;490;si;;uniplaces;https://demo.invalid/porto/100;DEMO
+2026-06-27;porto;Centro Histórico;435;si;;imovirtual;https://demo.invalid/porto/101;DEMO
+2026-06-06;porto;Centro Histórico;780;si;duplo;idealista;https://demo.invalid/porto/102;DEMO
+2026-06-20;porto;Centro Histórico;495;si;;olx;https://demo.invalid/porto/103;DEMO
+2026-06-18;porto;Centro Histórico;685;si;duplo;uniplaces;https://demo.invalid/porto/104;DEMO
+2026-06-23;porto;Centro Histórico;420;si;;olx;https://demo.invalid/porto/105;DEMO
+2026-06-23;porto;Cedofeita;370;no;;imovirtual;https://demo.invalid/porto/106;DEMO
+2026-06-28;porto;Cedofeita;365;no;;imovirtual;https://demo.invalid/porto/107;DEMO
+2026-06-16;porto;Cedofeita;380;si;;idealista;https://demo.invalid/porto/108;DEMO
+2026-06-07;porto;Cedofeita;440;;;uniplaces;https://demo.invalid/porto/109;DEMO
+2026-06-16;porto;Cedofeita;545;si;;idealista;https://demo.invalid/porto/110;DEMO
+2026-06-06;porto;Cedofeita;500;si;;idealista;https://demo.invalid/porto/111;DEMO
+2026-06-01;porto;Cedofeita;415;si;;olx;https://demo.invalid/porto/112;DEMO
+2026-06-05;porto;Cedofeita;605;si;suite;idealista;https://demo.invalid/porto/113;DEMO
+2026-06-20;porto;Cedofeita;535;no;;idealista;https://demo.invalid/porto/114;DEMO
+2026-06-09;porto;Cedofeita;750;;duplo;idealista;https://demo.invalid/porto/115;DEMO
+2026-06-17;porto;Cedofeita;370;no;;idealista;https://demo.invalid/porto/116;DEMO
+2026-06-04;porto;Lordelo do Ouro e Massarelos;460;si;;uniplaces;https://demo.invalid/porto/117;DEMO
+2026-06-11;porto;Lordelo do Ouro e Massarelos;545;si;suite;idealista;https://demo.invalid/porto/118;DEMO
+2026-06-28;porto;Lordelo do Ouro e Massarelos;465;parcial;;facebook;https://demo.invalid/porto/119;DEMO
+2026-06-23;porto;Lordelo do Ouro e Massarelos;515;parcial;;facebook;https://demo.invalid/porto/120;DEMO
+2026-06-08;porto;Lordelo do Ouro e Massarelos;440;si;;olx;https://demo.invalid/porto/121;DEMO
+2026-06-13;porto;Lordelo do Ouro e Massarelos;390;si;;idealista;https://demo.invalid/porto/122;DEMO
+2026-06-17;porto;Lordelo do Ouro e Massarelos;370;si;;idealista;https://demo.invalid/porto/123;DEMO
+2026-06-14;porto;Paranhos;390;parcial;;custojusto;https://demo.invalid/porto/124;DEMO
+2026-06-17;porto;Paranhos;405;si;;imovirtual;https://demo.invalid/porto/125;DEMO
+2026-06-15;porto;Paranhos;475;si;suite;idealista;https://demo.invalid/porto/126;DEMO
+2026-06-01;porto;Paranhos;510;si;suite;idealista;https://demo.invalid/porto/127;DEMO
+2026-06-12;porto;Paranhos;440;si;;idealista;https://demo.invalid/porto/128;DEMO
+2026-06-04;porto;Paranhos;680;parcial;duplo;olx;https://demo.invalid/porto/129;DEMO
+2026-06-23;porto;Paranhos;300;si;;olx;https://demo.invalid/porto/130;DEMO
+2026-06-21;porto;Paranhos;425;;;idealista;https://demo.invalid/porto/131;DEMO
+2026-06-21;porto;Paranhos;355;si;;imovirtual;https://demo.invalid/porto/132;DEMO
+2026-06-18;porto;Paranhos;425;no;;custojusto;https://demo.invalid/porto/133;DEMO
+2026-06-18;porto;Bonfim;345;si;;idealista;https://demo.invalid/porto/134;DEMO
+2026-06-03;porto;Bonfim;340;si;;custojusto;https://demo.invalid/porto/135;DEMO
+2026-06-17;porto;Bonfim;350;no;;imovirtual;https://demo.invalid/porto/136;DEMO
+2026-06-03;porto;Bonfim;410;si;;idealista;https://demo.invalid/porto/137;DEMO
+2026-06-23;porto;Bonfim;450;si;;imovirtual;https://demo.invalid/porto/138;DEMO
+2026-06-27;porto;Bonfim;400;si;;facebook;https://demo.invalid/porto/139;DEMO
+2026-06-17;porto;Bonfim;385;parcial;;idealista;https://demo.invalid/porto/140;DEMO
+2026-06-08;porto;Bonfim;420;si;;idealista;https://demo.invalid/porto/141;DEMO
+2026-06-01;porto;Matosinhos;320;;;imovirtual;https://demo.invalid/porto/142;DEMO
+2026-06-04;porto;Matosinhos;435;si;suite;olx;https://demo.invalid/porto/143;DEMO
+2026-06-03;porto;Matosinhos;495;si;;custojusto;https://demo.invalid/porto/144;DEMO
+2026-06-21;porto;Matosinhos;485;si;;custojusto;https://demo.invalid/porto/145;DEMO
+2026-07-03;lisboa;Santo António;710;no;;imovirtual;https://demo.invalid/lisboa/146;DEMO
+2026-07-10;lisboa;Santo António;515;si;;facebook;https://demo.invalid/lisboa/147;DEMO
+2026-07-27;lisboa;Santo António;600;si;;custojusto;https://demo.invalid/lisboa/148;DEMO
+2026-07-26;lisboa;Santo António;665;si;;imovirtual;https://demo.invalid/lisboa/149;DEMO
+2026-07-07;lisboa;Santo António;585;no;;imovirtual;https://demo.invalid/lisboa/150;DEMO
+2026-07-09;lisboa;Santo António;750;si;suite;olx;https://demo.invalid/lisboa/151;DEMO
+2026-07-20;lisboa;Santo António;630;no;;imovirtual;https://demo.invalid/lisboa/152;DEMO
+2026-07-15;lisboa;Santo António;605;;;uniplaces;https://demo.invalid/lisboa/153;DEMO
+2026-07-26;lisboa;Avenidas Novas;640;si;;imovirtual;https://demo.invalid/lisboa/154;DEMO
+2026-07-23;lisboa;Avenidas Novas;645;no;;olx;https://demo.invalid/lisboa/155;DEMO
+2026-07-26;lisboa;Avenidas Novas;840;no;suite;custojusto;https://demo.invalid/lisboa/156;DEMO
+2026-07-13;lisboa;Avenidas Novas;655;si;;idealista;https://demo.invalid/lisboa/157;DEMO
+2026-07-12;lisboa;Avenidas Novas;565;parcial;;idealista;https://demo.invalid/lisboa/158;DEMO
+2026-07-28;lisboa;Avenidas Novas;490;parcial;;idealista;https://demo.invalid/lisboa/159;DEMO
+2026-07-16;lisboa;Avenidas Novas;495;;;idealista;https://demo.invalid/lisboa/160;DEMO
+2026-07-20;lisboa;Avenidas Novas;550;si;;olx;https://demo.invalid/lisboa/161;DEMO
+2026-07-11;lisboa;Avenidas Novas;985;si;duplo;idealista;https://demo.invalid/lisboa/162;DEMO
+2026-07-05;lisboa;Avenidas Novas;515;si;;imovirtual;https://demo.invalid/lisboa/163;DEMO
+2026-07-16;lisboa;Avenidas Novas;700;si;;idealista;https://demo.invalid/lisboa/164;DEMO
+2026-07-15;lisboa;Avenidas Novas;565;;;idealista;https://demo.invalid/lisboa/165;DEMO
+2026-07-01;lisboa;Avenidas Novas;735;no;suite;imovirtual;https://demo.invalid/lisboa/166;DEMO
+2026-07-15;lisboa;Avenidas Novas;580;si;suite;facebook;https://demo.invalid/lisboa/167;DEMO
+2026-07-03;lisboa;Misericórdia;940;si;duplo;olx;https://demo.invalid/lisboa/168;DEMO
+2026-07-06;lisboa;Misericórdia;595;si;;idealista;https://demo.invalid/lisboa/169;DEMO
+2026-07-26;lisboa;Misericórdia;660;si;;idealista;https://demo.invalid/lisboa/170;DEMO
+2026-07-14;lisboa;Misericórdia;545;parcial;;idealista;https://demo.invalid/lisboa/171;DEMO
+2026-07-28;lisboa;Misericórdia;630;no;;custojusto;https://demo.invalid/lisboa/172;DEMO
+2026-07-17;lisboa;Alvalade;630;si;;idealista;https://demo.invalid/lisboa/173;DEMO
+2026-07-14;lisboa;Alvalade;500;no;;imovirtual;https://demo.invalid/lisboa/174;DEMO
+2026-07-17;lisboa;Alvalade;540;si;;imovirtual;https://demo.invalid/lisboa/175;DEMO
+2026-07-07;lisboa;Alvalade;610;no;;imovirtual;https://demo.invalid/lisboa/176;DEMO
+2026-07-21;lisboa;Alvalade;490;si;;olx;https://demo.invalid/lisboa/177;DEMO
+2026-07-11;lisboa;Alvalade;605;si;;imovirtual;https://demo.invalid/lisboa/178;DEMO
+2026-07-26;lisboa;Alvalade;490;si;;olx;https://demo.invalid/lisboa/179;DEMO
+2026-07-01;lisboa;Alvalade;540;parcial;;imovirtual;https://demo.invalid/lisboa/180;DEMO
+2026-07-25;lisboa;Alvalade;555;si;;imovirtual;https://demo.invalid/lisboa/181;DEMO
+2026-07-02;lisboa;Alvalade;515;si;;idealista;https://demo.invalid/lisboa/182;DEMO
+2026-07-20;lisboa;Alvalade;445;si;;idealista;https://demo.invalid/lisboa/183;DEMO
+2026-07-04;lisboa;Areeiro;460;no;;idealista;https://demo.invalid/lisboa/184;DEMO
+2026-07-19;lisboa;Areeiro;665;parcial;suite;facebook;https://demo.invalid/lisboa/185;DEMO
+2026-07-25;lisboa;Areeiro;535;parcial;;imovirtual;https://demo.invalid/lisboa/186;DEMO
+2026-07-15;lisboa;Areeiro;670;si;suite;idealista;https://demo.invalid/lisboa/187;DEMO
+2026-07-18;lisboa;Areeiro;435;si;;imovirtual;https://demo.invalid/lisboa/188;DEMO
+2026-07-21;lisboa;Areeiro;510;no;;idealista;https://demo.invalid/lisboa/189;DEMO
+2026-07-14;lisboa;Areeiro;705;si;;facebook;https://demo.invalid/lisboa/190;DEMO
+2026-07-25;lisboa;Arroios;460;no;;imovirtual;https://demo.invalid/lisboa/191;DEMO
+2026-07-03;lisboa;Arroios;435;si;;idealista;https://demo.invalid/lisboa/192;DEMO
+2026-07-07;lisboa;Arroios;500;si;suite;idealista;https://demo.invalid/lisboa/193;DEMO
+2026-07-03;lisboa;Arroios;550;no;;olx;https://demo.invalid/lisboa/194;DEMO
+2026-07-09;lisboa;Arroios;470;no;;imovirtual;https://demo.invalid/lisboa/195;DEMO
+2026-07-07;lisboa;Arroios;535;no;;imovirtual;https://demo.invalid/lisboa/196;DEMO
+2026-07-20;lisboa;Arroios;630;;;olx;https://demo.invalid/lisboa/197;DEMO
+2026-07-08;lisboa;Arroios;550;no;;olx;https://demo.invalid/lisboa/198;DEMO
+2026-07-09;lisboa;Arroios;445;si;;facebook;https://demo.invalid/lisboa/199;DEMO
+2026-07-22;lisboa;Arroios;485;no;;idealista;https://demo.invalid/lisboa/200;DEMO
+2026-07-23;lisboa;Arroios;485;parcial;;idealista;https://demo.invalid/lisboa/201;DEMO
+2026-07-07;lisboa;Arroios;555;no;suite;olx;https://demo.invalid/lisboa/202;DEMO
+2026-07-09;lisboa;Arroios;530;si;;olx;https://demo.invalid/lisboa/203;DEMO
+2026-07-20;lisboa;Arroios;655;si;suite;imovirtual;https://demo.invalid/lisboa/204;DEMO
+2026-07-22;lisboa;Arroios;620;si;suite;imovirtual;https://demo.invalid/lisboa/205;DEMO
+2026-07-07;lisboa;Arroios;650;si;;imovirtual;https://demo.invalid/lisboa/206;DEMO
+2026-07-21;lisboa;Penha de França;560;no;suite;idealista;https://demo.invalid/lisboa/207;DEMO
+2026-07-28;lisboa;Penha de França;480;no;;imovirtual;https://demo.invalid/lisboa/208;DEMO
+2026-07-08;lisboa;Penha de França;525;si;;uniplaces;https://demo.invalid/lisboa/209;DEMO
+2026-07-22;lisboa;Penha de França;555;si;;idealista;https://demo.invalid/lisboa/210;DEMO
+2026-07-13;lisboa;Penha de França;465;parcial;;uniplaces;https://demo.invalid/lisboa/211;DEMO
+2026-07-06;lisboa;Penha de França;395;si;;imovirtual;https://demo.invalid/lisboa/212;DEMO
+2026-07-07;lisboa;Penha de França;535;si;;imovirtual;https://demo.invalid/lisboa/213;DEMO
+2026-07-24;lisboa;Penha de França;660;si;suite;facebook;https://demo.invalid/lisboa/214;DEMO
+2026-07-23;lisboa;Penha de França;685;si;duplo;facebook;https://demo.invalid/lisboa/215;DEMO
+2026-07-07;lisboa;Penha de França;525;no;suite;idealista;https://demo.invalid/lisboa/216;DEMO
+2026-07-08;lisboa;Penha de França;360;parcial;;custojusto;https://demo.invalid/lisboa/217;DEMO
+2026-07-03;lisboa;Penha de França;515;no;;imovirtual;https://demo.invalid/lisboa/218;DEMO
+2026-07-17;lisboa;Benfica;615;si;;facebook;https://demo.invalid/lisboa/219;DEMO
+2026-07-17;lisboa;Benfica;405;parcial;;idealista;https://demo.invalid/lisboa/220;DEMO
+2026-07-22;lisboa;Benfica;855;si;duplo;uniplaces;https://demo.invalid/lisboa/221;DEMO
+2026-07-17;lisboa;Benfica;510;no;;facebook;https://demo.invalid/lisboa/222;DEMO
+2026-07-09;lisboa;Benfica;475;si;;idealista;https://demo.invalid/lisboa/223;DEMO
+2026-07-25;lisboa;Benfica;410;si;;idealista;https://demo.invalid/lisboa/224;DEMO
+2026-07-01;lisboa;Benfica;505;si;;idealista;https://demo.invalid/lisboa/225;DEMO
+2026-07-25;lisboa;Benfica;480;si;;custojusto;https://demo.invalid/lisboa/226;DEMO
+2026-07-12;lisboa;Benfica;435;si;;idealista;https://demo.invalid/lisboa/227;DEMO
+2026-07-23;lisboa;Lumiar;595;si;;idealista;https://demo.invalid/lisboa/228;DEMO
+2026-07-03;lisboa;Lumiar;680;parcial;suite;imovirtual;https://demo.invalid/lisboa/229;DEMO
+2026-07-06;lisboa;Lumiar;475;si;;olx;https://demo.invalid/lisboa/230;DEMO
+2026-07-21;lisboa;Amadora;535;si;duplo;idealista;https://demo.invalid/lisboa/231;DEMO
+2026-07-03;lisboa;Amadora;350;parcial;;olx;https://demo.invalid/lisboa/232;DEMO
+2026-07-19;lisboa;Amadora;425;si;;idealista;https://demo.invalid/lisboa/233;DEMO
+2026-07-02;lisboa;Amadora;455;si;;idealista;https://demo.invalid/lisboa/234;DEMO
+2026-07-11;lisboa;Amadora;445;no;suite;custojusto;https://demo.invalid/lisboa/235;DEMO
+2026-07-07;lisboa;Amadora;400;si;;olx;https://demo.invalid/lisboa/236;DEMO
+2026-07-02;lisboa;Almada;435;no;;olx;https://demo.invalid/lisboa/237;DEMO
+2026-07-12;lisboa;Almada;340;si;;idealista;https://demo.invalid/lisboa/238;DEMO
+2026-07-04;porto;Centro Histórico;665;parcial;suite;olx;https://demo.invalid/porto/239;DEMO
+2026-07-11;porto;Centro Histórico;590;si;suite;olx;https://demo.invalid/porto/240;DEMO
+2026-07-08;porto;Centro Histórico;475;no;suite;idealista;https://demo.invalid/porto/241;DEMO
+2026-07-05;porto;Centro Histórico;420;;;imovirtual;https://demo.invalid/porto/242;DEMO
+2026-07-03;porto;Centro Histórico;410;si;;idealista;https://demo.invalid/porto/243;DEMO
+2026-07-09;porto;Centro Histórico;490;si;;facebook;https://demo.invalid/porto/244;DEMO
+2026-07-26;porto;Centro Histórico;735;si;duplo;idealista;https://demo.invalid/porto/245;DEMO
+2026-07-23;porto;Centro Histórico;655;parcial;duplo;facebook;https://demo.invalid/porto/246;DEMO
+2026-07-24;porto;Centro Histórico;430;si;;imovirtual;https://demo.invalid/porto/247;DEMO
+2026-07-01;porto;Centro Histórico;425;no;;uniplaces;https://demo.invalid/porto/248;DEMO
+2026-07-01;porto;Cedofeita;470;si;;imovirtual;https://demo.invalid/porto/249;DEMO
+2026-07-21;porto;Cedofeita;405;si;;idealista;https://demo.invalid/porto/250;DEMO
+2026-07-24;porto;Cedofeita;405;parcial;;uniplaces;https://demo.invalid/porto/251;DEMO
+2026-07-02;porto;Cedofeita;520;no;;idealista;https://demo.invalid/porto/252;DEMO
+2026-07-04;porto;Cedofeita;510;si;;idealista;https://demo.invalid/porto/253;DEMO
+2026-07-02;porto;Cedofeita;435;si;;idealista;https://demo.invalid/porto/254;DEMO
+2026-07-19;porto;Cedofeita;415;si;;imovirtual;https://demo.invalid/porto/255;DEMO
+2026-07-25;porto;Cedofeita;405;si;;imovirtual;https://demo.invalid/porto/256;DEMO
+2026-07-02;porto;Cedofeita;615;no;suite;idealista;https://demo.invalid/porto/257;DEMO
+2026-07-12;porto;Cedofeita;425;si;;imovirtual;https://demo.invalid/porto/258;DEMO
+2026-07-03;porto;Cedofeita;425;si;;uniplaces;https://demo.invalid/porto/259;DEMO
+2026-07-06;porto;Cedofeita;645;si;duplo;idealista;https://demo.invalid/porto/260;DEMO
+2026-07-04;porto;Cedofeita;465;no;;idealista;https://demo.invalid/porto/261;DEMO
+2026-07-27;porto;Lordelo do Ouro e Massarelos;435;si;;idealista;https://demo.invalid/porto/262;DEMO
+2026-07-26;porto;Lordelo do Ouro e Massarelos;425;no;;uniplaces;https://demo.invalid/porto/263;DEMO
+2026-07-26;porto;Lordelo do Ouro e Massarelos;345;si;;olx;https://demo.invalid/porto/264;DEMO
+2026-07-27;porto;Lordelo do Ouro e Massarelos;440;si;;facebook;https://demo.invalid/porto/265;DEMO
+2026-07-25;porto;Lordelo do Ouro e Massarelos;485;si;;imovirtual;https://demo.invalid/porto/266;DEMO
+2026-07-21;porto;Lordelo do Ouro e Massarelos;685;parcial;suite;imovirtual;https://demo.invalid/porto/267;DEMO
+2026-07-02;porto;Lordelo do Ouro e Massarelos;480;si;;facebook;https://demo.invalid/porto/268;DEMO
+2026-07-02;porto;Paranhos;405;no;;imovirtual;https://demo.invalid/porto/269;DEMO
+2026-07-15;porto;Paranhos;400;si;;imovirtual;https://demo.invalid/porto/270;DEMO
+2026-07-08;porto;Paranhos;375;si;;olx;https://demo.invalid/porto/271;DEMO
+2026-07-13;porto;Paranhos;555;si;suite;olx;https://demo.invalid/porto/272;DEMO
+2026-07-10;porto;Paranhos;405;si;;custojusto;https://demo.invalid/porto/273;DEMO
+2026-07-14;porto;Paranhos;390;si;;idealista;https://demo.invalid/porto/274;DEMO
+2026-07-01;porto;Paranhos;430;si;suite;imovirtual;https://demo.invalid/porto/275;DEMO
+2026-07-14;porto;Paranhos;450;no;;olx;https://demo.invalid/porto/276;DEMO
+2026-07-22;porto;Paranhos;400;parcial;;idealista;https://demo.invalid/porto/277;DEMO
+2026-07-19;porto;Paranhos;360;no;;olx;https://demo.invalid/porto/278;DEMO
+2026-07-23;porto;Paranhos;345;no;;idealista;https://demo.invalid/porto/279;DEMO
+2026-07-26;porto;Bonfim;450;si;;uniplaces;https://demo.invalid/porto/280;DEMO
+2026-07-05;porto;Bonfim;350;si;;idealista;https://demo.invalid/porto/281;DEMO
+2026-07-20;porto;Bonfim;550;si;suite;custojusto;https://demo.invalid/porto/282;DEMO
+2026-07-13;porto;Bonfim;405;no;;idealista;https://demo.invalid/porto/283;DEMO
+2026-07-15;porto;Bonfim;380;no;;imovirtual;https://demo.invalid/porto/284;DEMO
+2026-07-06;porto;Bonfim;440;no;;idealista;https://demo.invalid/porto/285;DEMO
+2026-07-20;porto;Bonfim;400;si;;imovirtual;https://demo.invalid/porto/286;DEMO
+2026-07-25;porto;Matosinhos;460;;;imovirtual;https://demo.invalid/porto/287;DEMO
+2026-07-12;porto;Matosinhos;410;parcial;;idealista;https://demo.invalid/porto/288;DEMO
+2026-08-24;lisboa;Santo António;715;si;suite;imovirtual;https://demo.invalid/lisboa/289;DEMO
+2026-08-03;lisboa;Santo António;750;si;;idealista;https://demo.invalid/lisboa/290;DEMO
+2026-08-21;lisboa;Santo António;1320;no;duplo;custojusto;https://demo.invalid/lisboa/291;DEMO
+2026-08-10;lisboa;Santo António;665;si;;imovirtual;https://demo.invalid/lisboa/292;DEMO
+2026-08-16;lisboa;Santo António;1030;si;duplo;facebook;https://demo.invalid/lisboa/293;DEMO
+2026-08-28;lisboa;Santo António;615;no;;facebook;https://demo.invalid/lisboa/294;DEMO
+2026-08-28;lisboa;Santo António;690;si;;imovirtual;https://demo.invalid/lisboa/295;DEMO
+2026-08-02;lisboa;Santo António;735;no;;custojusto;https://demo.invalid/lisboa/296;DEMO
+2026-08-11;lisboa;Avenidas Novas;1125;no;duplo;idealista;https://demo.invalid/lisboa/297;DEMO
+2026-08-11;lisboa;Avenidas Novas;665;si;;imovirtual;https://demo.invalid/lisboa/298;DEMO
+2026-08-09;lisboa;Avenidas Novas;670;no;;idealista;https://demo.invalid/lisboa/299;DEMO
+2026-08-20;lisboa;Avenidas Novas;620;si;;uniplaces;https://demo.invalid/lisboa/300;DEMO
+2026-08-01;lisboa;Avenidas Novas;705;si;;idealista;https://demo.invalid/lisboa/301;DEMO
+2026-08-03;lisboa;Avenidas Novas;690;si;;imovirtual;https://demo.invalid/lisboa/302;DEMO
+2026-08-20;lisboa;Avenidas Novas;880;no;duplo;idealista;https://demo.invalid/lisboa/303;DEMO
+2026-08-02;lisboa;Avenidas Novas;450;parcial;;custojusto;https://demo.invalid/lisboa/304;DEMO
+2026-08-03;lisboa;Avenidas Novas;585;si;suite;olx;https://demo.invalid/lisboa/305;DEMO
+2026-08-03;lisboa;Avenidas Novas;620;no;;idealista;https://demo.invalid/lisboa/306;DEMO
+2026-08-13;lisboa;Avenidas Novas;625;no;;olx;https://demo.invalid/lisboa/307;DEMO
+2026-08-10;lisboa;Avenidas Novas;635;si;;olx;https://demo.invalid/lisboa/308;DEMO
+2026-08-11;lisboa;Avenidas Novas;715;si;;custojusto;https://demo.invalid/lisboa/309;DEMO
+2026-08-17;lisboa;Avenidas Novas;655;parcial;;imovirtual;https://demo.invalid/lisboa/310;DEMO
+2026-08-25;lisboa;Misericórdia;570;si;;olx;https://demo.invalid/lisboa/311;DEMO
+2026-08-01;lisboa;Misericórdia;725;no;suite;imovirtual;https://demo.invalid/lisboa/312;DEMO
+2026-08-01;lisboa;Misericórdia;550;si;;facebook;https://demo.invalid/lisboa/313;DEMO
+2026-08-20;lisboa;Misericórdia;610;si;;idealista;https://demo.invalid/lisboa/314;DEMO
+2026-08-15;lisboa;Misericórdia;655;no;;idealista;https://demo.invalid/lisboa/315;DEMO
+2026-08-13;lisboa;Misericórdia;680;si;suite;olx;https://demo.invalid/lisboa/316;DEMO
+2026-08-27;lisboa;Alvalade;515;si;;idealista;https://demo.invalid/lisboa/317;DEMO
+2026-08-27;lisboa;Alvalade;585;si;;uniplaces;https://demo.invalid/lisboa/318;DEMO
+2026-08-22;lisboa;Alvalade;435;parcial;;imovirtual;https://demo.invalid/lisboa/319;DEMO
+2026-08-13;lisboa;Alvalade;865;si;duplo;idealista;https://demo.invalid/lisboa/320;DEMO
+2026-08-23;lisboa;Alvalade;525;si;suite;imovirtual;https://demo.invalid/lisboa/321;DEMO
+2026-08-11;lisboa;Alvalade;565;si;;imovirtual;https://demo.invalid/lisboa/322;DEMO
+2026-08-25;lisboa;Alvalade;620;no;suite;uniplaces;https://demo.invalid/lisboa/323;DEMO
+2026-08-17;lisboa;Alvalade;475;si;;olx;https://demo.invalid/lisboa/324;DEMO
+2026-08-25;lisboa;Alvalade;850;no;;olx;https://demo.invalid/lisboa/325;DEMO
+2026-08-12;lisboa;Alvalade;615;si;;imovirtual;https://demo.invalid/lisboa/326;DEMO
+2026-08-25;lisboa;Alvalade;480;si;;olx;https://demo.invalid/lisboa/327;DEMO
+2026-08-16;lisboa;Alvalade;650;si;;olx;https://demo.invalid/lisboa/328;DEMO
+2026-08-06;lisboa;Areeiro;490;si;;imovirtual;https://demo.invalid/lisboa/329;DEMO
+2026-08-09;lisboa;Areeiro;630;si;suite;idealista;https://demo.invalid/lisboa/330;DEMO
+2026-08-05;lisboa;Areeiro;425;si;;custojusto;https://demo.invalid/lisboa/331;DEMO
+2026-08-02;lisboa;Areeiro;505;si;;imovirtual;https://demo.invalid/lisboa/332;DEMO
+2026-08-16;lisboa;Areeiro;445;no;;olx;https://demo.invalid/lisboa/333;DEMO
+2026-08-03;lisboa;Areeiro;505;si;;imovirtual;https://demo.invalid/lisboa/334;DEMO
+2026-08-07;lisboa;Areeiro;660;no;;olx;https://demo.invalid/lisboa/335;DEMO
+2026-08-28;lisboa;Areeiro;430;parcial;;imovirtual;https://demo.invalid/lisboa/336;DEMO
+2026-08-11;lisboa;Areeiro;525;si;;olx;https://demo.invalid/lisboa/337;DEMO
+2026-08-16;lisboa;Areeiro;535;no;;facebook;https://demo.invalid/lisboa/338;DEMO
+2026-08-05;lisboa;Arroios;485;si;;idealista;https://demo.invalid/lisboa/339;DEMO
+2026-08-25;lisboa;Arroios;795;parcial;duplo;olx;https://demo.invalid/lisboa/340;DEMO
+2026-08-09;lisboa;Arroios;425;si;;idealista;https://demo.invalid/lisboa/341;DEMO
+2026-08-14;lisboa;Arroios;615;si;;olx;https://demo.invalid/lisboa/342;DEMO
+2026-08-10;lisboa;Arroios;490;no;;idealista;https://demo.invalid/lisboa/343;DEMO
+2026-08-17;lisboa;Arroios;585;si;;imovirtual;https://demo.invalid/lisboa/344;DEMO
+2026-08-10;lisboa;Arroios;440;si;;imovirtual;https://demo.invalid/lisboa/345;DEMO
+2026-08-21;lisboa;Arroios;815;si;duplo;idealista;https://demo.invalid/lisboa/346;DEMO
+2026-08-05;lisboa;Arroios;560;si;;idealista;https://demo.invalid/lisboa/347;DEMO
+2026-08-23;lisboa;Arroios;625;si;;imovirtual;https://demo.invalid/lisboa/348;DEMO
+2026-08-24;lisboa;Arroios;630;no;suite;idealista;https://demo.invalid/lisboa/349;DEMO
+2026-08-27;lisboa;Arroios;555;no;;imovirtual;https://demo.invalid/lisboa/350;DEMO
+2026-08-01;lisboa;Arroios;545;;;uniplaces;https://demo.invalid/lisboa/351;DEMO
+2026-08-11;lisboa;Arroios;495;si;;idealista;https://demo.invalid/lisboa/352;DEMO
+2026-08-18;lisboa;Arroios;485;si;;idealista;https://demo.invalid/lisboa/353;DEMO
+2026-08-11;lisboa;Penha de França;680;si;duplo;idealista;https://demo.invalid/lisboa/354;DEMO
+2026-08-17;lisboa;Penha de França;475;no;;idealista;https://demo.invalid/lisboa/355;DEMO
+2026-08-23;lisboa;Penha de França;520;si;;custojusto;https://demo.invalid/lisboa/356;DEMO
+2026-08-08;lisboa;Penha de França;525;parcial;;imovirtual;https://demo.invalid/lisboa/357;DEMO
+2026-08-16;lisboa;Penha de França;440;si;;uniplaces;https://demo.invalid/lisboa/358;DEMO
+2026-08-11;lisboa;Penha de França;585;parcial;;facebook;https://demo.invalid/lisboa/359;DEMO
+2026-08-20;lisboa;Penha de França;580;parcial;suite;custojusto;https://demo.invalid/lisboa/360;DEMO
+2026-08-07;lisboa;Penha de França;590;no;suite;olx;https://demo.invalid/lisboa/361;DEMO
+2026-08-05;lisboa;Penha de França;505;parcial;;imovirtual;https://demo.invalid/lisboa/362;DEMO
+2026-08-14;lisboa;Penha de França;440;si;;facebook;https://demo.invalid/lisboa/363;DEMO
+2026-08-25;lisboa;Benfica;895;no;duplo;uniplaces;https://demo.invalid/lisboa/364;DEMO
+2026-08-19;lisboa;Benfica;430;no;;facebook;https://demo.invalid/lisboa/365;DEMO
+2026-08-08;lisboa;Benfica;460;si;;facebook;https://demo.invalid/lisboa/366;DEMO
+2026-08-19;lisboa;Benfica;425;si;;imovirtual;https://demo.invalid/lisboa/367;DEMO
+2026-08-14;lisboa;Benfica;765;si;duplo;imovirtual;https://demo.invalid/lisboa/368;DEMO
+2026-08-14;lisboa;Benfica;460;no;;idealista;https://demo.invalid/lisboa/369;DEMO
+2026-08-03;lisboa;Lumiar;460;si;;uniplaces;https://demo.invalid/lisboa/370;DEMO
+2026-08-24;lisboa;Lumiar;480;no;;uniplaces;https://demo.invalid/lisboa/371;DEMO
+2026-08-12;lisboa;Lumiar;715;si;duplo;facebook;https://demo.invalid/lisboa/372;DEMO
+2026-08-07;lisboa;Lumiar;515;si;;idealista;https://demo.invalid/lisboa/373;DEMO
+2026-08-04;lisboa;Lumiar;500;si;;idealista;https://demo.invalid/lisboa/374;DEMO
+2026-08-20;lisboa;Amadora;385;si;;olx;https://demo.invalid/lisboa/375;DEMO
+2026-08-15;lisboa;Amadora;595;si;duplo;olx;https://demo.invalid/lisboa/376;DEMO
+2026-08-25;lisboa;Amadora;380;parcial;;olx;https://demo.invalid/lisboa/377;DEMO
+2026-08-07;lisboa;Amadora;455;parcial;;idealista;https://demo.invalid/lisboa/378;DEMO
+2026-08-14;lisboa;Amadora;345;;;imovirtual;https://demo.invalid/lisboa/379;DEMO
+2026-08-15;lisboa;Amadora;385;si;;facebook;https://demo.invalid/lisboa/380;DEMO
+2026-08-07;lisboa;Amadora;390;no;;olx;https://demo.invalid/lisboa/381;DEMO
+2026-08-22;lisboa;Amadora;410;si;;idealista;https://demo.invalid/lisboa/382;DEMO
+2026-08-04;lisboa;Almada;700;si;duplo;idealista;https://demo.invalid/lisboa/383;DEMO
+2026-08-07;lisboa;Almada;405;si;;olx;https://demo.invalid/lisboa/384;DEMO
+2026-08-19;porto;Centro Histórico;660;si;suite;idealista;https://demo.invalid/porto/385;DEMO
+2026-08-01;porto;Centro Histórico;470;si;;facebook;https://demo.invalid/porto/386;DEMO
+2026-08-14;porto;Centro Histórico;530;no;;imovirtual;https://demo.invalid/porto/387;DEMO
+2026-08-16;porto;Centro Histórico;370;no;;imovirtual;https://demo.invalid/porto/388;DEMO
+2026-08-10;porto;Centro Histórico;475;no;;idealista;https://demo.invalid/porto/389;DEMO
+2026-08-06;porto;Centro Histórico;540;si;;olx;https://demo.invalid/porto/390;DEMO
+2026-08-14;porto;Centro Histórico;475;no;;idealista;https://demo.invalid/porto/391;DEMO
+2026-08-07;porto;Centro Histórico;805;si;duplo;imovirtual;https://demo.invalid/porto/392;DEMO
+2026-08-22;porto;Centro Histórico;555;si;;idealista;https://demo.invalid/porto/393;DEMO
+2026-08-25;porto;Centro Histórico;540;si;;facebook;https://demo.invalid/porto/394;DEMO
+2026-08-10;porto;Cedofeita;450;si;;uniplaces;https://demo.invalid/porto/395;DEMO
+2026-08-25;porto;Cedofeita;390;si;;uniplaces;https://demo.invalid/porto/396;DEMO
+2026-08-26;porto;Cedofeita;590;;suite;imovirtual;https://demo.invalid/porto/397;DEMO
+2026-08-20;porto;Cedofeita;855;no;duplo;olx;https://demo.invalid/porto/398;DEMO
+2026-08-05;porto;Cedofeita;825;si;duplo;idealista;https://demo.invalid/porto/399;DEMO
+2026-08-08;porto;Cedofeita;395;si;;imovirtual;https://demo.invalid/porto/400;DEMO
+2026-08-02;porto;Cedofeita;420;si;;idealista;https://demo.invalid/porto/401;DEMO
+2026-08-16;porto;Cedofeita;590;si;;imovirtual;https://demo.invalid/porto/402;DEMO
+2026-08-23;porto;Cedofeita;780;no;duplo;idealista;https://demo.invalid/porto/403;DEMO
+2026-08-19;porto;Cedofeita;450;si;;uniplaces;https://demo.invalid/porto/404;DEMO
+2026-08-17;porto;Cedofeita;490;no;;imovirtual;https://demo.invalid/porto/405;DEMO
+2026-08-05;porto;Cedofeita;400;si;;facebook;https://demo.invalid/porto/406;DEMO
+2026-08-06;porto;Cedofeita;485;;;imovirtual;https://demo.invalid/porto/407;DEMO
+2026-08-19;porto;Cedofeita;785;si;duplo;idealista;https://demo.invalid/porto/408;DEMO
+2026-08-15;porto;Lordelo do Ouro e Massarelos;445;si;;idealista;https://demo.invalid/porto/409;DEMO
+2026-08-26;porto;Lordelo do Ouro e Massarelos;485;si;;olx;https://demo.invalid/porto/410;DEMO
+2026-08-01;porto;Lordelo do Ouro e Massarelos;550;si;suite;idealista;https://demo.invalid/porto/411;DEMO
+2026-08-12;porto;Lordelo do Ouro e Massarelos;435;si;;idealista;https://demo.invalid/porto/412;DEMO
+2026-08-16;porto;Lordelo do Ouro e Massarelos;380;no;;facebook;https://demo.invalid/porto/413;DEMO
+2026-08-17;porto;Lordelo do Ouro e Massarelos;555;si;;olx;https://demo.invalid/porto/414;DEMO
+2026-08-14;porto;Lordelo do Ouro e Massarelos;530;si;;imovirtual;https://demo.invalid/porto/415;DEMO
+2026-08-08;porto;Paranhos;475;si;suite;imovirtual;https://demo.invalid/porto/416;DEMO
+2026-08-16;porto;Paranhos;470;no;;idealista;https://demo.invalid/porto/417;DEMO
+2026-08-08;porto;Paranhos;290;si;;idealista;https://demo.invalid/porto/418;DEMO
+2026-08-25;porto;Paranhos;405;no;;idealista;https://demo.invalid/porto/419;DEMO
+2026-08-02;porto;Paranhos;350;;;idealista;https://demo.invalid/porto/420;DEMO
+2026-08-04;porto;Paranhos;320;si;;idealista;https://demo.invalid/porto/421;DEMO
+2026-08-23;porto;Paranhos;475;si;;idealista;https://demo.invalid/porto/422;DEMO
+2026-08-24;porto;Paranhos;460;no;;idealista;https://demo.invalid/porto/423;DEMO
+2026-08-05;porto;Paranhos;385;;;imovirtual;https://demo.invalid/porto/424;DEMO
+2026-08-07;porto;Paranhos;340;no;;olx;https://demo.invalid/porto/425;DEMO
+2026-08-25;porto;Paranhos;320;si;;idealista;https://demo.invalid/porto/426;DEMO
+2026-08-17;porto;Bonfim;445;no;suite;idealista;https://demo.invalid/porto/427;DEMO
+2026-08-26;porto;Bonfim;410;no;;idealista;https://demo.invalid/porto/428;DEMO
+2026-08-04;porto;Bonfim;430;si;;idealista;https://demo.invalid/porto/429;DEMO
+2026-08-10;porto;Bonfim;370;si;;idealista;https://demo.invalid/porto/430;DEMO
+2026-08-11;porto;Bonfim;380;parcial;suite;facebook;https://demo.invalid/porto/431;DEMO
+2026-08-23;porto;Bonfim;440;no;;olx;https://demo.invalid/porto/432;DEMO
+2026-08-28;porto;Bonfim;425;si;;custojusto;https://demo.invalid/porto/433;DEMO
+2026-08-28;porto;Bonfim;470;si;suite;idealista;https://demo.invalid/porto/434;DEMO
+2026-08-23;porto;Matosinhos;435;si;suite;uniplaces;https://demo.invalid/porto/435;DEMO
+2026-08-04;porto;Matosinhos;505;parcial;;idealista;https://demo.invalid/porto/436;DEMO
+2026-09-10;lisboa;Santo António;940;si;suite;olx;https://demo.invalid/lisboa/437;DEMO
+2026-09-03;lisboa;Santo António;710;no;;olx;https://demo.invalid/lisboa/438;DEMO
+2026-09-01;lisboa;Santo António;725;no;;idealista;https://demo.invalid/lisboa/439;DEMO
+2026-09-19;lisboa;Santo António;600;si;;custojusto;https://demo.invalid/lisboa/440;DEMO
+2026-09-01;lisboa;Santo António;695;si;;idealista;https://demo.invalid/lisboa/441;DEMO
+2026-09-26;lisboa;Santo António;790;si;suite;idealista;https://demo.invalid/lisboa/442;DEMO
+2026-09-23;lisboa;Santo António;725;si;;olx;https://demo.invalid/lisboa/443;DEMO
+2026-09-24;lisboa;Santo António;705;si;;custojusto;https://demo.invalid/lisboa/444;DEMO
+2026-09-02;lisboa;Avenidas Novas;810;si;suite;uniplaces;https://demo.invalid/lisboa/445;DEMO
+2026-09-07;lisboa;Avenidas Novas;635;si;;olx;https://demo.invalid/lisboa/446;DEMO
+2026-09-01;lisboa;Avenidas Novas;695;si;;idealista;https://demo.invalid/lisboa/447;DEMO
+2026-09-04;lisboa;Avenidas Novas;665;;;idealista;https://demo.invalid/lisboa/448;DEMO
+2026-09-02;lisboa;Avenidas Novas;470;si;;idealista;https://demo.invalid/lisboa/449;DEMO
+2026-09-21;lisboa;Avenidas Novas;775;si;;facebook;https://demo.invalid/lisboa/450;DEMO
+2026-09-25;lisboa;Avenidas Novas;545;si;;idealista;https://demo.invalid/lisboa/451;DEMO
+2026-09-19;lisboa;Avenidas Novas;575;si;;idealista;https://demo.invalid/lisboa/452;DEMO
+2026-09-21;lisboa;Avenidas Novas;485;si;;idealista;https://demo.invalid/lisboa/453;DEMO
+2026-09-23;lisboa;Avenidas Novas;640;no;;idealista;https://demo.invalid/lisboa/454;DEMO
+2026-09-20;lisboa;Avenidas Novas;645;si;;idealista;https://demo.invalid/lisboa/455;DEMO
+2026-09-04;lisboa;Misericórdia;625;si;;imovirtual;https://demo.invalid/lisboa/456;DEMO
+2026-09-12;lisboa;Misericórdia;755;parcial;;imovirtual;https://demo.invalid/lisboa/457;DEMO
+2026-09-12;lisboa;Misericórdia;720;no;;olx;https://demo.invalid/lisboa/458;DEMO
+2026-09-05;lisboa;Misericórdia;640;si;;idealista;https://demo.invalid/lisboa/459;DEMO
+2026-09-16;lisboa;Misericórdia;690;si;;imovirtual;https://demo.invalid/lisboa/460;DEMO
+2026-09-02;lisboa;Misericórdia;1210;parcial;duplo;imovirtual;https://demo.invalid/lisboa/461;DEMO
+2026-09-20;lisboa;Misericórdia;665;parcial;;olx;https://demo.invalid/lisboa/462;DEMO
+2026-09-07;lisboa;Misericórdia;875;parcial;duplo;imovirtual;https://demo.invalid/lisboa/463;DEMO
+2026-09-07;lisboa;Alvalade;665;si;suite;imovirtual;https://demo.invalid/lisboa/464;DEMO
+2026-09-03;lisboa;Alvalade;505;si;;facebook;https://demo.invalid/lisboa/465;DEMO
+2026-09-04;lisboa;Alvalade;645;si;;olx;https://demo.invalid/lisboa/466;DEMO
+2026-09-28;lisboa;Alvalade;595;si;;facebook;https://demo.invalid/lisboa/467;DEMO
+2026-09-12;lisboa;Alvalade;655;si;;idealista;https://demo.invalid/lisboa/468;DEMO
+2026-09-24;lisboa;Alvalade;595;;;facebook;https://demo.invalid/lisboa/469;DEMO
+2026-09-15;lisboa;Alvalade;610;si;;imovirtual;https://demo.invalid/lisboa/470;DEMO
+2026-09-03;lisboa;Alvalade;630;no;;idealista;https://demo.invalid/lisboa/471;DEMO
+2026-09-22;lisboa;Alvalade;620;no;;imovirtual;https://demo.invalid/lisboa/472;DEMO
+2026-09-05;lisboa;Alvalade;590;si;;imovirtual;https://demo.invalid/lisboa/473;DEMO
+2026-09-07;lisboa;Alvalade;755;si;;idealista;https://demo.invalid/lisboa/474;DEMO
+2026-09-25;lisboa;Areeiro;635;no;;imovirtual;https://demo.invalid/lisboa/475;DEMO
+2026-09-06;lisboa;Areeiro;730;si;;idealista;https://demo.invalid/lisboa/476;DEMO
+2026-09-22;lisboa;Areeiro;605;si;;idealista;https://demo.invalid/lisboa/477;DEMO
+2026-09-02;lisboa;Areeiro;525;parcial;;idealista;https://demo.invalid/lisboa/478;DEMO
+2026-09-16;lisboa;Areeiro;480;si;;imovirtual;https://demo.invalid/lisboa/479;DEMO
+2026-09-25;lisboa;Areeiro;690;si;;idealista;https://demo.invalid/lisboa/480;DEMO
+2026-09-20;lisboa;Areeiro;585;si;;facebook;https://demo.invalid/lisboa/481;DEMO
+2026-09-07;lisboa;Areeiro;695;si;;custojusto;https://demo.invalid/lisboa/482;DEMO
+2026-09-01;lisboa;Areeiro;600;no;;olx;https://demo.invalid/lisboa/483;DEMO
+2026-09-03;lisboa;Areeiro;450;parcial;;idealista;https://demo.invalid/lisboa/484;DEMO
+2026-09-08;lisboa;Arroios;500;si;;idealista;https://demo.invalid/lisboa/485;DEMO
+2026-09-25;lisboa;Arroios;620;no;;custojusto;https://demo.invalid/lisboa/486;DEMO
+2026-09-19;lisboa;Arroios;605;si;;imovirtual;https://demo.invalid/lisboa/487;DEMO
+2026-09-02;lisboa;Arroios;440;si;;imovirtual;https://demo.invalid/lisboa/488;DEMO
+2026-09-14;lisboa;Arroios;470;si;;idealista;https://demo.invalid/lisboa/489;DEMO
+2026-09-04;lisboa;Arroios;580;si;;idealista;https://demo.invalid/lisboa/490;DEMO
+2026-09-10;lisboa;Arroios;575;no;;facebook;https://demo.invalid/lisboa/491;DEMO
+2026-09-25;lisboa;Arroios;455;si;;imovirtual;https://demo.invalid/lisboa/492;DEMO
+2026-09-13;lisboa;Arroios;425;si;;facebook;https://demo.invalid/lisboa/493;DEMO
+2026-09-02;lisboa;Arroios;600;si;;imovirtual;https://demo.invalid/lisboa/494;DEMO
+2026-09-12;lisboa;Arroios;555;si;;facebook;https://demo.invalid/lisboa/495;DEMO
+2026-09-03;lisboa;Arroios;590;si;;imovirtual;https://demo.invalid/lisboa/496;DEMO
+2026-09-25;lisboa;Arroios;460;;;idealista;https://demo.invalid/lisboa/497;DEMO
+2026-09-11;lisboa;Penha de França;500;no;;imovirtual;https://demo.invalid/lisboa/498;DEMO
+2026-09-21;lisboa;Penha de França;450;si;;imovirtual;https://demo.invalid/lisboa/499;DEMO
+2026-09-11;lisboa;Penha de França;505;si;;imovirtual;https://demo.invalid/lisboa/500;DEMO
+2026-09-03;lisboa;Penha de França;470;;;imovirtual;https://demo.invalid/lisboa/501;DEMO
+2026-09-25;lisboa;Penha de França;475;si;;olx;https://demo.invalid/lisboa/502;DEMO
+2026-09-24;lisboa;Penha de França;520;no;suite;imovirtual;https://demo.invalid/lisboa/503;DEMO
+2026-09-06;lisboa;Penha de França;470;si;;idealista;https://demo.invalid/lisboa/504;DEMO
+2026-09-19;lisboa;Penha de França;465;si;;idealista;https://demo.invalid/lisboa/505;DEMO
+2026-09-18;lisboa;Penha de França;520;si;;custojusto;https://demo.invalid/lisboa/506;DEMO
+2026-09-11;lisboa;Penha de França;435;si;;olx;https://demo.invalid/lisboa/507;DEMO
+2026-09-17;lisboa;Benfica;635;si;;imovirtual;https://demo.invalid/lisboa/508;DEMO
+2026-09-18;lisboa;Benfica;570;no;;imovirtual;https://demo.invalid/lisboa/509;DEMO
+2026-09-14;lisboa;Benfica;765;parcial;duplo;imovirtual;https://demo.invalid/lisboa/510;DEMO
+2026-09-08;lisboa;Benfica;535;si;;olx;https://demo.invalid/lisboa/511;DEMO
+2026-09-16;lisboa;Benfica;520;si;;idealista;https://demo.invalid/lisboa/512;DEMO
+2026-09-11;lisboa;Benfica;540;no;;olx;https://demo.invalid/lisboa/513;DEMO
+2026-09-13;lisboa;Benfica;525;si;suite;imovirtual;https://demo.invalid/lisboa/514;DEMO
+2026-09-07;lisboa;Benfica;575;si;;olx;https://demo.invalid/lisboa/515;DEMO
+2026-09-06;lisboa;Benfica;750;no;duplo;idealista;https://demo.invalid/lisboa/516;DEMO
+2026-09-01;lisboa;Lumiar;560;si;;facebook;https://demo.invalid/lisboa/517;DEMO
+2026-09-03;lisboa;Lumiar;605;;;idealista;https://demo.invalid/lisboa/518;DEMO
+2026-09-08;lisboa;Lumiar;580;no;;facebook;https://demo.invalid/lisboa/519;DEMO
+2026-09-26;lisboa;Lumiar;540;si;;idealista;https://demo.invalid/lisboa/520;DEMO
+2026-09-03;lisboa;Lumiar;575;si;;olx;https://demo.invalid/lisboa/521;DEMO
+2026-09-22;lisboa;Amadora;455;si;suite;custojusto;https://demo.invalid/lisboa/522;DEMO
+2026-09-21;lisboa;Amadora;515;no;suite;imovirtual;https://demo.invalid/lisboa/523;DEMO
+2026-09-09;lisboa;Amadora;315;si;;olx;https://demo.invalid/lisboa/524;DEMO
+2026-09-09;lisboa;Amadora;410;si;;idealista;https://demo.invalid/lisboa/525;DEMO
+2026-09-20;lisboa;Amadora;780;no;duplo;custojusto;https://demo.invalid/lisboa/526;DEMO
+2026-09-04;lisboa;Amadora;405;si;suite;idealista;https://demo.invalid/lisboa/527;DEMO
+2026-09-28;lisboa;Almada;565;no;suite;olx;https://demo.invalid/lisboa/528;DEMO
+2026-09-28;lisboa;Almada;430;si;suite;imovirtual;https://demo.invalid/lisboa/529;DEMO
+2026-09-19;lisboa;Almada;425;no;;olx;https://demo.invalid/lisboa/530;DEMO
+2026-09-09;lisboa;Almada;485;no;;idealista;https://demo.invalid/lisboa/531;DEMO
+2026-09-03;lisboa;Almada;365;si;;uniplaces;https://demo.invalid/lisboa/532;DEMO
+2026-09-06;porto;Centro Histórico;480;si;;idealista;https://demo.invalid/porto/533;DEMO
+2026-09-14;porto;Centro Histórico;575;si;;idealista;https://demo.invalid/porto/534;DEMO
+2026-09-27;porto;Centro Histórico;500;;;imovirtual;https://demo.invalid/porto/535;DEMO
+2026-09-23;porto;Centro Histórico;535;si;;idealista;https://demo.invalid/porto/536;DEMO
+2026-09-03;porto;Centro Histórico;505;si;;imovirtual;https://demo.invalid/porto/537;DEMO
+2026-09-25;porto;Centro Histórico;505;;;imovirtual;https://demo.invalid/porto/538;DEMO
+2026-09-23;porto;Centro Histórico;550;si;suite;facebook;https://demo.invalid/porto/539;DEMO
+2026-09-06;porto;Centro Histórico;525;no;;facebook;https://demo.invalid/porto/540;DEMO
+2026-09-23;porto;Centro Histórico;740;si;duplo;imovirtual;https://demo.invalid/porto/541;DEMO
+2026-09-11;porto;Centro Histórico;540;si;;idealista;https://demo.invalid/porto/542;DEMO
+2026-09-03;porto;Cedofeita;455;no;;imovirtual;https://demo.invalid/porto/543;DEMO
+2026-09-21;porto;Cedofeita;470;si;;facebook;https://demo.invalid/porto/544;DEMO
+2026-09-24;porto;Cedofeita;395;si;;idealista;https://demo.invalid/porto/545;DEMO
+2026-09-06;porto;Cedofeita;415;si;;idealista;https://demo.invalid/porto/546;DEMO
+2026-09-18;porto;Cedofeita;535;si;;uniplaces;https://demo.invalid/porto/547;DEMO
+2026-09-21;porto;Cedofeita;440;si;;idealista;https://demo.invalid/porto/548;DEMO
+2026-09-01;porto;Cedofeita;525;no;;imovirtual;https://demo.invalid/porto/549;DEMO
+2026-09-25;porto;Cedofeita;430;si;;imovirtual;https://demo.invalid/porto/550;DEMO
+2026-09-20;porto;Cedofeita;415;si;;idealista;https://demo.invalid/porto/551;DEMO
+2026-09-10;porto;Cedofeita;395;si;;idealista;https://demo.invalid/porto/552;DEMO
+2026-09-21;porto;Cedofeita;650;si;duplo;imovirtual;https://demo.invalid/porto/553;DEMO
+2026-09-14;porto;Lordelo do Ouro e Massarelos;500;parcial;;idealista;https://demo.invalid/porto/554;DEMO
+2026-09-09;porto;Lordelo do Ouro e Massarelos;500;parcial;;custojusto;https://demo.invalid/porto/555;DEMO
+2026-09-12;porto;Lordelo do Ouro e Massarelos;575;si;duplo;imovirtual;https://demo.invalid/porto/556;DEMO
+2026-09-08;porto;Lordelo do Ouro e Massarelos;520;si;;imovirtual;https://demo.invalid/porto/557;DEMO
+2026-09-25;porto;Lordelo do Ouro e Massarelos;500;no;;idealista;https://demo.invalid/porto/558;DEMO
+2026-09-08;porto;Lordelo do Ouro e Massarelos;485;si;;idealista;https://demo.invalid/porto/559;DEMO
+2026-09-27;porto;Lordelo do Ouro e Massarelos;460;si;;imovirtual;https://demo.invalid/porto/560;DEMO
+2026-09-04;porto;Lordelo do Ouro e Massarelos;580;si;;imovirtual;https://demo.invalid/porto/561;DEMO
+2026-09-09;porto;Paranhos;430;si;;custojusto;https://demo.invalid/porto/562;DEMO
+2026-09-11;porto;Paranhos;395;no;;idealista;https://demo.invalid/porto/563;DEMO
+2026-09-01;porto;Paranhos;460;;;idealista;https://demo.invalid/porto/564;DEMO
+2026-09-05;porto;Paranhos;465;no;;idealista;https://demo.invalid/porto/565;DEMO
+2026-09-07;porto;Paranhos;435;;;facebook;https://demo.invalid/porto/566;DEMO
+2026-09-18;porto;Paranhos;405;no;;idealista;https://demo.invalid/porto/567;DEMO
+2026-09-03;porto;Paranhos;340;si;;imovirtual;https://demo.invalid/porto/568;DEMO
+2026-09-22;porto;Paranhos;420;;;custojusto;https://demo.invalid/porto/569;DEMO
+2026-09-16;porto;Paranhos;445;si;;imovirtual;https://demo.invalid/porto/570;DEMO
+2026-09-14;porto;Paranhos;645;no;duplo;olx;https://demo.invalid/porto/571;DEMO
+2026-09-06;porto;Bonfim;430;no;;custojusto;https://demo.invalid/porto/572;DEMO
+2026-09-03;porto;Bonfim;460;no;suite;uniplaces;https://demo.invalid/porto/573;DEMO
+2026-09-10;porto;Bonfim;630;si;duplo;imovirtual;https://demo.invalid/porto/574;DEMO
+2026-09-08;porto;Bonfim;390;no;;idealista;https://demo.invalid/porto/575;DEMO
+2026-09-28;porto;Bonfim;505;si;;olx;https://demo.invalid/porto/576;DEMO
+2026-09-01;porto;Bonfim;525;parcial;;idealista;https://demo.invalid/porto/577;DEMO
+2026-09-06;porto;Bonfim;450;si;;idealista;https://demo.invalid/porto/578;DEMO
+2026-09-25;porto;Bonfim;455;;;idealista;https://demo.invalid/porto/579;DEMO
+2026-09-14;porto;Bonfim;485;no;;idealista;https://demo.invalid/porto/580;DEMO
+2026-09-25;porto;Bonfim;550;si;;uniplaces;https://demo.invalid/porto/581;DEMO
+2026-09-10;porto;Matosinhos;580;si;suite;imovirtual;https://demo.invalid/porto/582;DEMO
+2026-09-06;porto;Matosinhos;480;parcial;;uniplaces;https://demo.invalid/porto/583;DEMO
+2026-09-16;porto;Matosinhos;595;no;suite;idealista;https://demo.invalid/porto/584;DEMO
+2026-09-26;porto;Matosinhos;475;si;;idealista;https://demo.invalid/porto/585;DEMO
+2026-09-28;porto;Matosinhos;550;si;;idealista;https://demo.invalid/porto/586;DEMO
+2026-10-19;lisboa;Santo António;600;;;uniplaces;https://demo.invalid/lisboa/587;DEMO
+2026-10-19;lisboa;Santo António;735;si;;imovirtual;https://demo.invalid/lisboa/588;DEMO
+2026-10-08;lisboa;Santo António;615;no;;idealista;https://demo.invalid/lisboa/589;DEMO
+2026-10-23;lisboa;Santo António;705;si;;imovirtual;https://demo.invalid/lisboa/590;DEMO
+2026-10-09;lisboa;Santo António;690;si;;imovirtual;https://demo.invalid/lisboa/591;DEMO
+2026-10-03;lisboa;Santo António;765;no;;idealista;https://demo.invalid/lisboa/592;DEMO
+2026-10-22;lisboa;Santo António;995;si;duplo;idealista;https://demo.invalid/lisboa/593;DEMO
+2026-10-10;lisboa;Santo António;715;si;;imovirtual;https://demo.invalid/lisboa/594;DEMO
+2026-10-12;lisboa;Santo António;875;;suite;imovirtual;https://demo.invalid/lisboa/595;DEMO
+2026-10-25;lisboa;Avenidas Novas;615;parcial;;idealista;https://demo.invalid/lisboa/596;DEMO
+2026-10-14;lisboa;Avenidas Novas;670;si;suite;custojusto;https://demo.invalid/lisboa/597;DEMO
+2026-10-11;lisboa;Avenidas Novas;755;si;suite;imovirtual;https://demo.invalid/lisboa/598;DEMO
+2026-10-17;lisboa;Avenidas Novas;785;si;;uniplaces;https://demo.invalid/lisboa/599;DEMO
+2026-10-24;lisboa;Avenidas Novas;670;si;;imovirtual;https://demo.invalid/lisboa/600;DEMO
+2026-10-28;lisboa;Avenidas Novas;745;no;;olx;https://demo.invalid/lisboa/601;DEMO
+2026-10-14;lisboa;Avenidas Novas;585;si;;uniplaces;https://demo.invalid/lisboa/602;DEMO
+2026-10-03;lisboa;Avenidas Novas;1045;si;duplo;olx;https://demo.invalid/lisboa/603;DEMO
+2026-10-03;lisboa;Avenidas Novas;550;no;;idealista;https://demo.invalid/lisboa/604;DEMO
+2026-10-16;lisboa;Avenidas Novas;625;si;;facebook;https://demo.invalid/lisboa/605;DEMO
+2026-10-22;lisboa;Avenidas Novas;780;si;;imovirtual;https://demo.invalid/lisboa/606;DEMO
+2026-10-27;lisboa;Avenidas Novas;530;si;suite;facebook;https://demo.invalid/lisboa/607;DEMO
+2026-10-02;lisboa;Avenidas Novas;485;si;;uniplaces;https://demo.invalid/lisboa/608;DEMO
+2026-10-05;lisboa;Misericórdia;650;si;;imovirtual;https://demo.invalid/lisboa/609;DEMO
+2026-10-08;lisboa;Misericórdia;610;si;;facebook;https://demo.invalid/lisboa/610;DEMO
+2026-10-01;lisboa;Misericórdia;595;si;;olx;https://demo.invalid/lisboa/611;DEMO
+2026-10-08;lisboa;Misericórdia;630;si;suite;custojusto;https://demo.invalid/lisboa/612;DEMO
+2026-10-12;lisboa;Misericórdia;750;si;;idealista;https://demo.invalid/lisboa/613;DEMO
+2026-10-27;lisboa;Misericórdia;475;si;;custojusto;https://demo.invalid/lisboa/614;DEMO
+2026-10-21;lisboa;Misericórdia;580;si;;facebook;https://demo.invalid/lisboa/615;DEMO
+2026-10-27;lisboa;Misericórdia;650;no;;idealista;https://demo.invalid/lisboa/616;DEMO
+2026-10-06;lisboa;Alvalade;645;si;;uniplaces;https://demo.invalid/lisboa/617;DEMO
+2026-10-08;lisboa;Alvalade;565;si;;olx;https://demo.invalid/lisboa/618;DEMO
+2026-10-22;lisboa;Alvalade;775;si;suite;imovirtual;https://demo.invalid/lisboa/619;DEMO
+2026-10-02;lisboa;Alvalade;675;no;;uniplaces;https://demo.invalid/lisboa/620;DEMO
+2026-10-16;lisboa;Alvalade;525;parcial;;idealista;https://demo.invalid/lisboa/621;DEMO
+2026-10-24;lisboa;Alvalade;605;si;;imovirtual;https://demo.invalid/lisboa/622;DEMO
+2026-10-02;lisboa;Alvalade;1105;no;duplo;imovirtual;https://demo.invalid/lisboa/623;DEMO
+2026-10-05;lisboa;Alvalade;550;no;;uniplaces;https://demo.invalid/lisboa/624;DEMO
+2026-10-14;lisboa;Alvalade;600;si;;idealista;https://demo.invalid/lisboa/625;DEMO
+2026-10-14;lisboa;Alvalade;470;si;;uniplaces;https://demo.invalid/lisboa/626;DEMO
+2026-10-05;lisboa;Alvalade;745;si;suite;facebook;https://demo.invalid/lisboa/627;DEMO
+2026-10-17;lisboa;Alvalade;730;si;suite;olx;https://demo.invalid/lisboa/628;DEMO
+2026-10-10;lisboa;Areeiro;660;si;;idealista;https://demo.invalid/lisboa/629;DEMO
+2026-10-16;lisboa;Areeiro;590;parcial;;idealista;https://demo.invalid/lisboa/630;DEMO
+2026-10-28;lisboa;Areeiro;605;parcial;;uniplaces;https://demo.invalid/lisboa/631;DEMO
+2026-10-03;lisboa;Areeiro;940;si;duplo;uniplaces;https://demo.invalid/lisboa/632;DEMO
+2026-10-22;lisboa;Areeiro;555;no;;custojusto;https://demo.invalid/lisboa/633;DEMO
+2026-10-24;lisboa;Areeiro;840;si;duplo;imovirtual;https://demo.invalid/lisboa/634;DEMO
+2026-10-12;lisboa;Areeiro;665;si;;imovirtual;https://demo.invalid/lisboa/635;DEMO
+2026-10-15;lisboa;Arroios;585;si;suite;facebook;https://demo.invalid/lisboa/636;DEMO
+2026-10-07;lisboa;Arroios;615;si;suite;facebook;https://demo.invalid/lisboa/637;DEMO
+2026-10-02;lisboa;Arroios;510;si;suite;idealista;https://demo.invalid/lisboa/638;DEMO
+2026-10-13;lisboa;Arroios;660;si;;imovirtual;https://demo.invalid/lisboa/639;DEMO
+2026-10-06;lisboa;Arroios;470;no;;imovirtual;https://demo.invalid/lisboa/640;DEMO
+2026-10-15;lisboa;Arroios;535;si;;olx;https://demo.invalid/lisboa/641;DEMO
+2026-10-05;lisboa;Arroios;620;no;suite;custojusto;https://demo.invalid/lisboa/642;DEMO
+2026-10-11;lisboa;Arroios;575;si;;olx;https://demo.invalid/lisboa/643;DEMO
+2026-10-27;lisboa;Arroios;530;si;;uniplaces;https://demo.invalid/lisboa/644;DEMO
+2026-10-07;lisboa;Arroios;445;si;;imovirtual;https://demo.invalid/lisboa/645;DEMO
+2026-10-24;lisboa;Arroios;555;si;;idealista;https://demo.invalid/lisboa/646;DEMO
+2026-10-21;lisboa;Arroios;555;si;;idealista;https://demo.invalid/lisboa/647;DEMO
+2026-10-15;lisboa;Arroios;490;si;;olx;https://demo.invalid/lisboa/648;DEMO
+2026-10-04;lisboa;Arroios;600;si;;imovirtual;https://demo.invalid/lisboa/649;DEMO
+2026-10-27;lisboa;Arroios;600;si;;imovirtual;https://demo.invalid/lisboa/650;DEMO
+2026-10-06;lisboa;Arroios;480;si;;idealista;https://demo.invalid/lisboa/651;DEMO
+2026-10-17;lisboa;Penha de França;455;parcial;;olx;https://demo.invalid/lisboa/652;DEMO
+2026-10-16;lisboa;Penha de França;555;si;suite;idealista;https://demo.invalid/lisboa/653;DEMO
+2026-10-07;lisboa;Penha de França;485;si;suite;idealista;https://demo.invalid/lisboa/654;DEMO
+2026-10-07;lisboa;Penha de França;480;si;;imovirtual;https://demo.invalid/lisboa/655;DEMO
+2026-10-14;lisboa;Penha de França;550;si;suite;imovirtual;https://demo.invalid/lisboa/656;DEMO
+2026-10-16;lisboa;Penha de França;490;si;;idealista;https://demo.invalid/lisboa/657;DEMO
+2026-10-04;lisboa;Penha de França;440;si;;idealista;https://demo.invalid/lisboa/658;DEMO
+2026-10-14;lisboa;Penha de França;515;no;;idealista;https://demo.invalid/lisboa/659;DEMO
+2026-10-04;lisboa;Penha de França;470;parcial;;idealista;https://demo.invalid/lisboa/660;DEMO
+2026-10-11;lisboa;Penha de França;430;si;;idealista;https://demo.invalid/lisboa/661;DEMO
+2026-10-24;lisboa;Penha de França;440;si;;facebook;https://demo.invalid/lisboa/662;DEMO
+2026-10-22;lisboa;Benfica;465;si;;olx;https://demo.invalid/lisboa/663;DEMO
+2026-10-06;lisboa;Benfica;445;si;;olx;https://demo.invalid/lisboa/664;DEMO
+2026-10-28;lisboa;Benfica;525;no;;uniplaces;https://demo.invalid/lisboa/665;DEMO
+2026-10-13;lisboa;Benfica;655;si;duplo;imovirtual;https://demo.invalid/lisboa/666;DEMO
+2026-10-17;lisboa;Benfica;665;no;duplo;imovirtual;https://demo.invalid/lisboa/667;DEMO
+2026-10-16;lisboa;Benfica;470;si;;custojusto;https://demo.invalid/lisboa/668;DEMO
+2026-10-28;lisboa;Benfica;490;si;;uniplaces;https://demo.invalid/lisboa/669;DEMO
+2026-10-07;lisboa;Benfica;500;si;;imovirtual;https://demo.invalid/lisboa/670;DEMO
+2026-10-01;lisboa;Benfica;515;si;;idealista;https://demo.invalid/lisboa/671;DEMO
+2026-10-02;lisboa;Lumiar;550;parcial;;imovirtual;https://demo.invalid/lisboa/672;DEMO
+2026-10-17;lisboa;Lumiar;535;si;;imovirtual;https://demo.invalid/lisboa/673;DEMO
+2026-10-13;lisboa;Lumiar;455;parcial;;facebook;https://demo.invalid/lisboa/674;DEMO
+2026-10-25;lisboa;Amadora;510;si;suite;imovirtual;https://demo.invalid/lisboa/675;DEMO
+2026-10-16;lisboa;Amadora;475;si;;imovirtual;https://demo.invalid/lisboa/676;DEMO
+2026-10-14;lisboa;Amadora;390;si;;imovirtual;https://demo.invalid/lisboa/677;DEMO
+2026-10-02;lisboa;Amadora;440;si;;olx;https://demo.invalid/lisboa/678;DEMO
+2026-10-25;lisboa;Amadora;385;si;;olx;https://demo.invalid/lisboa/679;DEMO
+2026-10-04;lisboa;Amadora;610;;suite;imovirtual;https://demo.invalid/lisboa/680;DEMO
+2026-10-20;lisboa;Amadora;305;si;;imovirtual;https://demo.invalid/lisboa/681;DEMO
+2026-10-01;lisboa;Almada;350;parcial;;olx;https://demo.invalid/lisboa/682;DEMO
+2026-10-02;lisboa;Almada;425;si;;idealista;https://demo.invalid/lisboa/683;DEMO
+2026-10-04;lisboa;Almada;405;no;;idealista;https://demo.invalid/lisboa/684;DEMO
+2026-10-15;porto;Centro Histórico;460;no;;imovirtual;https://demo.invalid/porto/685;DEMO
+2026-10-25;porto;Centro Histórico;875;si;duplo;idealista;https://demo.invalid/porto/686;DEMO
+2026-10-16;porto;Centro Histórico;520;si;;uniplaces;https://demo.invalid/porto/687;DEMO
+2026-10-16;porto;Centro Histórico;505;si;;idealista;https://demo.invalid/porto/688;DEMO
+2026-10-02;porto;Centro Histórico;650;si;suite;custojusto;https://demo.invalid/porto/689;DEMO
+2026-10-23;porto;Centro Histórico;595;parcial;;facebook;https://demo.invalid/porto/690;DEMO
+2026-10-10;porto;Centro Histórico;485;si;;idealista;https://demo.invalid/porto/691;DEMO
+2026-10-15;porto;Centro Histórico;705;no;duplo;facebook;https://demo.invalid/porto/692;DEMO
+2026-10-02;porto;Centro Histórico;620;si;;idealista;https://demo.invalid/porto/693;DEMO
+2026-10-17;porto;Centro Histórico;780;si;duplo;custojusto;https://demo.invalid/porto/694;DEMO
+2026-10-04;porto;Centro Histórico;630;no;;facebook;https://demo.invalid/porto/695;DEMO
+2026-10-18;porto;Cedofeita;500;parcial;;idealista;https://demo.invalid/porto/696;DEMO
+2026-10-08;porto;Cedofeita;370;si;;olx;https://demo.invalid/porto/697;DEMO
+2026-10-15;porto;Cedofeita;450;si;;imovirtual;https://demo.invalid/porto/698;DEMO
+2026-10-01;porto;Cedofeita;440;si;;olx;https://demo.invalid/porto/699;DEMO
+2026-10-21;porto;Cedofeita;490;si;suite;idealista;https://demo.invalid/porto/700;DEMO
+2026-10-16;porto;Cedofeita;530;parcial;;olx;https://demo.invalid/porto/701;DEMO
+2026-10-28;porto;Cedofeita;535;si;;facebook;https://demo.invalid/porto/702;DEMO
+2026-10-28;porto;Cedofeita;470;no;suite;olx;https://demo.invalid/porto/703;DEMO
+2026-10-07;porto;Cedofeita;545;no;suite;uniplaces;https://demo.invalid/porto/704;DEMO
+2026-10-13;porto;Cedofeita;740;no;duplo;uniplaces;https://demo.invalid/porto/705;DEMO
+2026-10-22;porto;Cedofeita;955;si;duplo;olx;https://demo.invalid/porto/706;DEMO
+2026-10-23;porto;Cedofeita;475;si;suite;imovirtual;https://demo.invalid/porto/707;DEMO
+2026-10-21;porto;Cedofeita;440;si;;idealista;https://demo.invalid/porto/708;DEMO
+2026-10-27;porto;Lordelo do Ouro e Massarelos;555;;;imovirtual;https://demo.invalid/porto/709;DEMO
+2026-10-04;porto;Lordelo do Ouro e Massarelos;385;si;;custojusto;https://demo.invalid/porto/710;DEMO
+2026-10-08;porto;Lordelo do Ouro e Massarelos;500;si;;facebook;https://demo.invalid/porto/711;DEMO
+2026-10-20;porto;Lordelo do Ouro e Massarelos;525;si;;imovirtual;https://demo.invalid/porto/712;DEMO
+2026-10-20;porto;Lordelo do Ouro e Massarelos;490;no;;idealista;https://demo.invalid/porto/713;DEMO
+2026-10-16;porto;Lordelo do Ouro e Massarelos;515;si;;imovirtual;https://demo.invalid/porto/714;DEMO
+2026-10-19;porto;Paranhos;695;si;duplo;idealista;https://demo.invalid/porto/715;DEMO
+2026-10-13;porto;Paranhos;870;no;duplo;imovirtual;https://demo.invalid/porto/716;DEMO
+2026-10-28;porto;Paranhos;505;si;suite;olx;https://demo.invalid/porto/717;DEMO
+2026-10-09;porto;Paranhos;435;no;;imovirtual;https://demo.invalid/porto/718;DEMO
+2026-10-18;porto;Paranhos;375;no;;idealista;https://demo.invalid/porto/719;DEMO
+2026-10-02;porto;Paranhos;380;si;suite;idealista;https://demo.invalid/porto/720;DEMO
+2026-10-21;porto;Paranhos;445;parcial;;imovirtual;https://demo.invalid/porto/721;DEMO
+2026-10-28;porto;Paranhos;340;si;;facebook;https://demo.invalid/porto/722;DEMO
+2026-10-05;porto;Paranhos;385;si;;imovirtual;https://demo.invalid/porto/723;DEMO
+2026-10-14;porto;Paranhos;385;no;;uniplaces;https://demo.invalid/porto/724;DEMO
+2026-10-15;porto;Bonfim;490;si;;olx;https://demo.invalid/porto/725;DEMO
+2026-10-05;porto;Bonfim;505;si;suite;uniplaces;https://demo.invalid/porto/726;DEMO
+2026-10-02;porto;Bonfim;470;no;;olx;https://demo.invalid/porto/727;DEMO
+2026-10-26;porto;Bonfim;435;no;;idealista;https://demo.invalid/porto/728;DEMO
+2026-10-26;porto;Bonfim;450;si;;idealista;https://demo.invalid/porto/729;DEMO
+2026-10-03;porto;Bonfim;390;no;;idealista;https://demo.invalid/porto/730;DEMO
+2026-10-20;porto;Bonfim;405;no;;uniplaces;https://demo.invalid/porto/731;DEMO
+2026-10-01;porto;Bonfim;495;parcial;;idealista;https://demo.invalid/porto/732;DEMO
+2026-10-21;porto;Bonfim;420;no;suite;custojusto;https://demo.invalid/porto/733;DEMO
+2026-10-11;porto;Matosinhos;585;si;suite;imovirtual;https://demo.invalid/porto/734;DEMO
+2026-10-21;porto;Matosinhos;415;si;;idealista;https://demo.invalid/porto/735;DEMO
+2026-10-28;porto;Matosinhos;500;si;suite;custojusto;https://demo.invalid/porto/736;DEMO
+2026-10-16;porto;Matosinhos;430;si;;idealista;https://demo.invalid/porto/737;DEMO
+2026-10-12;porto;Matosinhos;445;si;;idealista;https://demo.invalid/porto/738;DEMO
+2026-11-19;lisboa;Santo António;695;si;;idealista;https://demo.invalid/lisboa/739;DEMO
+2026-11-21;lisboa;Santo António;585;si;;imovirtual;https://demo.invalid/lisboa/740;DEMO
+2026-11-19;lisboa;Santo António;680;si;;facebook;https://demo.invalid/lisboa/741;DEMO
+2026-11-18;lisboa;Santo António;700;si;;uniplaces;https://demo.invalid/lisboa/742;DEMO
+2026-11-10;lisboa;Santo António;1115;si;duplo;idealista;https://demo.invalid/lisboa/743;DEMO
+2026-11-11;lisboa;Santo António;675;si;;custojusto;https://demo.invalid/lisboa/744;DEMO
+2026-11-27;lisboa;Santo António;705;no;;imovirtual;https://demo.invalid/lisboa/745;DEMO
+2026-11-09;lisboa;Santo António;570;si;;imovirtual;https://demo.invalid/lisboa/746;DEMO
+2026-11-26;lisboa;Avenidas Novas;570;no;;idealista;https://demo.invalid/lisboa/747;DEMO
+2026-11-16;lisboa;Avenidas Novas;585;si;;facebook;https://demo.invalid/lisboa/748;DEMO
+2026-11-16;lisboa;Avenidas Novas;560;si;;idealista;https://demo.invalid/lisboa/749;DEMO
+2026-11-12;lisboa;Avenidas Novas;510;no;;olx;https://demo.invalid/lisboa/750;DEMO
+2026-11-07;lisboa;Avenidas Novas;640;si;;olx;https://demo.invalid/lisboa/751;DEMO
+2026-11-12;lisboa;Avenidas Novas;695;si;;imovirtual;https://demo.invalid/lisboa/752;DEMO
+2026-11-22;lisboa;Avenidas Novas;600;no;suite;idealista;https://demo.invalid/lisboa/753;DEMO
+2026-11-12;lisboa;Avenidas Novas;650;si;;olx;https://demo.invalid/lisboa/754;DEMO
+2026-11-02;lisboa;Avenidas Novas;570;si;;uniplaces;https://demo.invalid/lisboa/755;DEMO
+2026-11-22;lisboa;Avenidas Novas;550;si;;uniplaces;https://demo.invalid/lisboa/756;DEMO
+2026-11-15;lisboa;Avenidas Novas;650;no;;imovirtual;https://demo.invalid/lisboa/757;DEMO
+2026-11-09;lisboa;Avenidas Novas;520;si;;uniplaces;https://demo.invalid/lisboa/758;DEMO
+2026-11-27;lisboa;Misericórdia;745;no;;idealista;https://demo.invalid/lisboa/759;DEMO
+2026-11-09;lisboa;Misericórdia;585;no;;uniplaces;https://demo.invalid/lisboa/760;DEMO
+2026-11-20;lisboa;Misericórdia;610;si;;olx;https://demo.invalid/lisboa/761;DEMO
+2026-11-12;lisboa;Misericórdia;620;si;;idealista;https://demo.invalid/lisboa/762;DEMO
+2026-11-27;lisboa;Misericórdia;625;no;;olx;https://demo.invalid/lisboa/763;DEMO
+2026-11-25;lisboa;Misericórdia;685;no;;idealista;https://demo.invalid/lisboa/764;DEMO
+2026-11-20;lisboa;Alvalade;610;si;;idealista;https://demo.invalid/lisboa/765;DEMO
+2026-11-06;lisboa;Alvalade;615;no;;olx;https://demo.invalid/lisboa/766;DEMO
+2026-11-18;lisboa;Alvalade;1040;si;duplo;idealista;https://demo.invalid/lisboa/767;DEMO
+2026-11-21;lisboa;Alvalade;605;no;;olx;https://demo.invalid/lisboa/768;DEMO
+2026-11-11;lisboa;Alvalade;465;si;;idealista;https://demo.invalid/lisboa/769;DEMO
+2026-11-16;lisboa;Alvalade;685;si;;idealista;https://demo.invalid/lisboa/770;DEMO
+2026-11-09;lisboa;Alvalade;550;no;;idealista;https://demo.invalid/lisboa/771;DEMO
+2026-11-07;lisboa;Alvalade;625;parcial;;imovirtual;https://demo.invalid/lisboa/772;DEMO
+2026-11-07;lisboa;Alvalade;590;si;;olx;https://demo.invalid/lisboa/773;DEMO
+2026-11-07;lisboa;Areeiro;635;si;;olx;https://demo.invalid/lisboa/774;DEMO
+2026-11-19;lisboa;Areeiro;550;si;;idealista;https://demo.invalid/lisboa/775;DEMO
+2026-11-19;lisboa;Areeiro;560;no;;imovirtual;https://demo.invalid/lisboa/776;DEMO
+2026-11-15;lisboa;Areeiro;555;si;;imovirtual;https://demo.invalid/lisboa/777;DEMO
+2026-11-22;lisboa;Areeiro;595;no;;idealista;https://demo.invalid/lisboa/778;DEMO
+2026-11-25;lisboa;Areeiro;825;si;duplo;facebook;https://demo.invalid/lisboa/779;DEMO
+2026-11-23;lisboa;Areeiro;470;si;;idealista;https://demo.invalid/lisboa/780;DEMO
+2026-11-06;lisboa;Arroios;540;si;;custojusto;https://demo.invalid/lisboa/781;DEMO
+2026-11-25;lisboa;Arroios;710;si;suite;uniplaces;https://demo.invalid/lisboa/782;DEMO
+2026-11-02;lisboa;Arroios;550;no;;facebook;https://demo.invalid/lisboa/783;DEMO
+2026-11-09;lisboa;Arroios;475;no;;idealista;https://demo.invalid/lisboa/784;DEMO
+2026-11-10;lisboa;Arroios;625;si;;idealista;https://demo.invalid/lisboa/785;DEMO
+2026-11-09;lisboa;Arroios;570;no;suite;uniplaces;https://demo.invalid/lisboa/786;DEMO
+2026-11-22;lisboa;Arroios;660;no;;idealista;https://demo.invalid/lisboa/787;DEMO
+2026-11-01;lisboa;Arroios;665;si;suite;olx;https://demo.invalid/lisboa/788;DEMO
+2026-11-01;lisboa;Arroios;625;si;suite;idealista;https://demo.invalid/lisboa/789;DEMO
+2026-11-23;lisboa;Arroios;655;parcial;;idealista;https://demo.invalid/lisboa/790;DEMO
+2026-11-06;lisboa;Arroios;475;no;;idealista;https://demo.invalid/lisboa/791;DEMO
+2026-11-04;lisboa;Arroios;575;si;;imovirtual;https://demo.invalid/lisboa/792;DEMO
+2026-11-09;lisboa;Arroios;915;parcial;duplo;imovirtual;https://demo.invalid/lisboa/793;DEMO
+2026-11-21;lisboa;Arroios;470;no;;imovirtual;https://demo.invalid/lisboa/794;DEMO
+2026-11-05;lisboa;Arroios;430;parcial;;idealista;https://demo.invalid/lisboa/795;DEMO
+2026-11-14;lisboa;Arroios;480;si;;idealista;https://demo.invalid/lisboa/796;DEMO
+2026-11-11;lisboa;Penha de França;510;si;suite;custojusto;https://demo.invalid/lisboa/797;DEMO
+2026-11-17;lisboa;Penha de França;535;si;;idealista;https://demo.invalid/lisboa/798;DEMO
+2026-11-20;lisboa;Penha de França;415;;;idealista;https://demo.invalid/lisboa/799;DEMO
+2026-11-08;lisboa;Penha de França;445;no;suite;idealista;https://demo.invalid/lisboa/800;DEMO
+2026-11-14;lisboa;Penha de França;475;no;;idealista;https://demo.invalid/lisboa/801;DEMO
+2026-11-20;lisboa;Penha de França;615;no;suite;imovirtual;https://demo.invalid/lisboa/802;DEMO
+2026-11-20;lisboa;Penha de França;480;si;suite;custojusto;https://demo.invalid/lisboa/803;DEMO
+2026-11-18;lisboa;Penha de França;560;si;suite;idealista;https://demo.invalid/lisboa/804;DEMO
+2026-11-24;lisboa;Penha de França;535;si;;uniplaces;https://demo.invalid/lisboa/805;DEMO
+2026-11-03;lisboa;Penha de França;485;si;;imovirtual;https://demo.invalid/lisboa/806;DEMO
+2026-11-11;lisboa;Benfica;415;si;;idealista;https://demo.invalid/lisboa/807;DEMO
+2026-11-12;lisboa;Benfica;580;no;;idealista;https://demo.invalid/lisboa/808;DEMO
+2026-11-05;lisboa;Benfica;540;si;;imovirtual;https://demo.invalid/lisboa/809;DEMO
+2026-11-18;lisboa;Benfica;830;no;duplo;imovirtual;https://demo.invalid/lisboa/810;DEMO
+2026-11-08;lisboa;Benfica;425;parcial;;idealista;https://demo.invalid/lisboa/811;DEMO
+2026-11-08;lisboa;Benfica;515;parcial;suite;olx;https://demo.invalid/lisboa/812;DEMO
+2026-11-26;lisboa;Benfica;550;si;;idealista;https://demo.invalid/lisboa/813;DEMO
+2026-11-23;lisboa;Benfica;590;si;suite;custojusto;https://demo.invalid/lisboa/814;DEMO
+2026-11-12;lisboa;Lumiar;465;si;;uniplaces;https://demo.invalid/lisboa/815;DEMO
+2026-11-16;lisboa;Lumiar;665;si;;imovirtual;https://demo.invalid/lisboa/816;DEMO
+2026-11-04;lisboa;Lumiar;530;parcial;suite;olx;https://demo.invalid/lisboa/817;DEMO
+2026-11-12;lisboa;Amadora;415;si;;imovirtual;https://demo.invalid/lisboa/818;DEMO
+2026-11-01;lisboa;Amadora;405;si;;idealista;https://demo.invalid/lisboa/819;DEMO
+2026-11-08;lisboa;Amadora;645;si;duplo;olx;https://demo.invalid/lisboa/820;DEMO
+2026-11-27;lisboa;Amadora;385;no;;idealista;https://demo.invalid/lisboa/821;DEMO
+2026-11-08;lisboa;Amadora;400;si;;idealista;https://demo.invalid/lisboa/822;DEMO
+2026-11-04;lisboa;Amadora;415;no;;idealista;https://demo.invalid/lisboa/823;DEMO
+2026-11-16;lisboa;Almada;370;si;;idealista;https://demo.invalid/lisboa/824;DEMO
+2026-11-05;lisboa;Almada;400;si;;imovirtual;https://demo.invalid/lisboa/825;DEMO
+2026-11-09;lisboa;Almada;425;parcial;suite;imovirtual;https://demo.invalid/lisboa/826;DEMO
+2026-11-23;porto;Centro Histórico;660;;;imovirtual;https://demo.invalid/porto/827;DEMO
+2026-11-01;porto;Centro Histórico;690;si;suite;facebook;https://demo.invalid/porto/828;DEMO
+2026-11-25;porto;Centro Histórico;370;si;;olx;https://demo.invalid/porto/829;DEMO
+2026-11-02;porto;Centro Histórico;470;parcial;;olx;https://demo.invalid/porto/830;DEMO
+2026-11-23;porto;Centro Histórico;700;parcial;suite;imovirtual;https://demo.invalid/porto/831;DEMO
+2026-11-02;porto;Centro Histórico;510;si;;olx;https://demo.invalid/porto/832;DEMO
+2026-11-25;porto;Centro Histórico;470;si;;idealista;https://demo.invalid/porto/833;DEMO
+2026-11-12;porto;Centro Histórico;480;no;;imovirtual;https://demo.invalid/porto/834;DEMO
+2026-11-22;porto;Centro Histórico;450;si;;facebook;https://demo.invalid/porto/835;DEMO
+2026-11-03;porto;Centro Histórico;690;si;suite;imovirtual;https://demo.invalid/porto/836;DEMO
+2026-11-23;porto;Centro Histórico;485;parcial;;imovirtual;https://demo.invalid/porto/837;DEMO
+2026-11-19;porto;Centro Histórico;485;si;;imovirtual;https://demo.invalid/porto/838;DEMO
+2026-11-28;porto;Cedofeita;455;no;;idealista;https://demo.invalid/porto/839;DEMO
+2026-11-15;porto;Cedofeita;740;parcial;duplo;uniplaces;https://demo.invalid/porto/840;DEMO
+2026-11-09;porto;Cedofeita;495;no;;idealista;https://demo.invalid/porto/841;DEMO
+2026-11-15;porto;Cedofeita;415;si;;imovirtual;https://demo.invalid/porto/842;DEMO
+2026-11-25;porto;Cedofeita;480;si;;idealista;https://demo.invalid/porto/843;DEMO
+2026-11-06;porto;Cedofeita;575;;suite;facebook;https://demo.invalid/porto/844;DEMO
+2026-11-26;porto;Cedofeita;450;si;;uniplaces;https://demo.invalid/porto/845;DEMO
+2026-11-19;porto;Cedofeita;740;parcial;suite;facebook;https://demo.invalid/porto/846;DEMO
+2026-11-10;porto;Cedofeita;595;si;suite;imovirtual;https://demo.invalid/porto/847;DEMO
+2026-11-22;porto;Cedofeita;460;;suite;uniplaces;https://demo.invalid/porto/848;DEMO
+2026-11-25;porto;Cedofeita;765;parcial;suite;imovirtual;https://demo.invalid/porto/849;DEMO
+2026-11-12;porto;Cedofeita;560;si;;imovirtual;https://demo.invalid/porto/850;DEMO
+2026-11-25;porto;Lordelo do Ouro e Massarelos;470;no;;idealista;https://demo.invalid/porto/851;DEMO
+2026-11-11;porto;Lordelo do Ouro e Massarelos;485;si;;custojusto;https://demo.invalid/porto/852;DEMO
+2026-11-25;porto;Lordelo do Ouro e Massarelos;530;si;;idealista;https://demo.invalid/porto/853;DEMO
+2026-11-05;porto;Lordelo do Ouro e Massarelos;485;no;;imovirtual;https://demo.invalid/porto/854;DEMO
+2026-11-06;porto;Lordelo do Ouro e Massarelos;495;no;;idealista;https://demo.invalid/porto/855;DEMO
+2026-11-23;porto;Paranhos;530;parcial;suite;idealista;https://demo.invalid/porto/856;DEMO
+2026-11-15;porto;Paranhos;445;si;;olx;https://demo.invalid/porto/857;DEMO
+2026-11-04;porto;Paranhos;380;no;;imovirtual;https://demo.invalid/porto/858;DEMO
+2026-11-17;porto;Paranhos;470;parcial;suite;idealista;https://demo.invalid/porto/859;DEMO
+2026-11-01;porto;Paranhos;585;si;suite;idealista;https://demo.invalid/porto/860;DEMO
+2026-11-02;porto;Paranhos;515;si;;olx;https://demo.invalid/porto/861;DEMO
+2026-11-13;porto;Paranhos;335;si;;custojusto;https://demo.invalid/porto/862;DEMO
+2026-11-05;porto;Paranhos;400;no;;idealista;https://demo.invalid/porto/863;DEMO
+2026-11-05;porto;Bonfim;435;no;suite;olx;https://demo.invalid/porto/864;DEMO
+2026-11-21;porto;Bonfim;470;si;;idealista;https://demo.invalid/porto/865;DEMO
+2026-11-24;porto;Bonfim;320;parcial;;imovirtual;https://demo.invalid/porto/866;DEMO
+2026-11-12;porto;Bonfim;490;si;;uniplaces;https://demo.invalid/porto/867;DEMO
+2026-11-05;porto;Bonfim;610;si;duplo;idealista;https://demo.invalid/porto/868;DEMO
+2026-11-20;porto;Bonfim;445;si;;custojusto;https://demo.invalid/porto/869;DEMO
+2026-11-06;porto;Bonfim;425;si;;facebook;https://demo.invalid/porto/870;DEMO
+2026-11-23;porto;Bonfim;495;si;;imovirtual;https://demo.invalid/porto/871;DEMO
+2026-11-12;porto;Bonfim;380;si;;olx;https://demo.invalid/porto/872;DEMO
+2026-11-26;porto;Bonfim;510;si;suite;idealista;https://demo.invalid/porto/873;DEMO
+2026-11-11;porto;Matosinhos;430;si;;olx;https://demo.invalid/porto/874;DEMO
+2026-11-25;porto;Matosinhos;460;si;;imovirtual;https://demo.invalid/porto/875;DEMO
