@@ -6,9 +6,11 @@ interface Props {
     tagline: string;
     current?: LangId;
     langLabel: string;
+    /** Subruta actual (p. ej. '/lisboa') para que el cambio de idioma no te saque de la página. */
+    subpath?: string;
 }
 
-export default function SiteHeader({ tagline, current, langLabel }: Props) {
+export default function SiteHeader({ tagline, current, langLabel, subpath = '' }: Props) {
     return (
         <header className={styles.header}>
             <div className={styles.headerInner}>
@@ -20,7 +22,7 @@ export default function SiteHeader({ tagline, current, langLabel }: Props) {
                     {LANG_IDS.map((id) => (
                         <Link
                             key={id}
-                            href={`/${id}`}
+                            href={`/${id}${subpath}`}
                             hrefLang={LOCALES[id].locale}
                             className={`${styles.lang} ${id === current ? styles.langActive : ''}`}
                             aria-current={id === current ? 'page' : undefined}

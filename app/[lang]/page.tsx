@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { fill, formatEuros, getCityIndex } from '@/lib/priceIndex';
 import SiteHeader from '@/components/Site/SiteHeader';
 import SiteFooter from '@/components/Site/SiteFooter';
 import { CITIES, CITY_IDS } from '@/lib/cities';
@@ -60,13 +62,23 @@ export default function LangPage({ params }: { params: { lang: string } }) {
                         {dict.cities.title}
                     </h2>
                     <div className={styles.cards}>
-                        {CITY_IDS.map((id) => (
-                            <div key={id} className={`${styles.card} ${styles.cityCard}`}>
-                                <strong>{CITIES[id].name[lang]}</strong>
-                                <span>{dict.cities.blurbs[id]}</span>
-                                <em className={styles.badge}>{dict.cities.comingSoon}</em>
-                            </div>
-                        ))}
+                        {CITY_IDS.map((id) => {
+                            const data = getCityIndex(id);
+                            return (
+                                <Link key={id} href={`/${lang}/${id}`} className={`${styles.card} ${styles.cityCard}`}>
+                                    <strong>{CITIES[id].name[lang]}</strong>
+                                    <span>{dict.cities.blurbs[id]}</span>
+                                    <em className={styles.badge}>
+                                        {data.median !== null
+                                            ? fill(dict.cities.cardMedian, {
+                                                  price: formatEuros(data.median, LOCALES[lang].locale),
+                                                  n: data.n,
+                                              })
+                                            : dict.cities.comingSoon}
+                                    </em>
+                                </Link>
+                            );
+                        })}
                     </div>
                 </section>
 
