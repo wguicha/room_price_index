@@ -1,0 +1,252 @@
+/**
+ * Alertas de Idealista → hoja "Índice quartos – anuncios".
+ *
+ * Instalación (una sola vez):
+ *   1. En la hoja: Extensiones → Apps Script. Borra el contenido y pega este archivo completo.
+ *   2. Elige la función `instalar` y pulsa Ejecutar. Acepta los permisos (Gmail y Hojas).
+ *   Desde ahí corre sola cada 15 minutos.
+ *
+ * Qué hace en cada corrida:
+ *   - Lee las alertas "Novo quarto…" y "Desceu o preço…" que llegan a williamalbertoguicha+quartos@gmail.com.
+ *   - Extrae fecha, ciudad, zona, precio, tipo, gastos, url y notas.
+ *   - Agrega una fila en "anuncios". Si el anuncio ya está ese mes, no lo duplica; si bajó de
+ *     precio, actualiza el precio de su fila.
+ *   - Lo dudoso (zona no reconocida, residencias, varios anuncios en un correo) va a la pestaña
+ *     "revisar" con el motivo, para que decidas tú.
+ *   - Quita el correo de la bandeja de entrada y le pone la etiqueta "quartos-alertas/procesados".
+ *   - Mueve a la papelera los procesados con más de DIAS_GUARDAR días (Gmail los borra del todo
+ *     30 días después).
+ */
+
+const CONFIG = {
+  ALIAS: 'williamalbertoguicha+quartos@gmail.com',
+  ETIQUETA: 'quartos-alertas/procesados',
+  HOJA_ANUNCIOS: 'anuncios',
+  HOJA_REVISAR: 'revisar',
+  HOJA_ZONAS: 'Zonas',
+  DIAS_GUARDAR: 7,
+  MAX_HILOS_POR_CORRIDA: 100,
+};
+
+const COLUMNAS = ['fecha', 'ciudad', 'zona', 'precio_mes', 'gastos_incluidos', 'tipo', 'fuente', 'url', 'notas'];
+
+// ---------------------------------------------------------------------------
+// Entrada: instalación y corrida
+// ---------------------------------------------------------------------------
+
+function instalar() {
+  ScriptApp.getProjectTriggers()
+    .filter((t) => t.getHandlerFunction() === 'procesarAlertas')
+    .forEach((t) => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('procesarAlertas').timeBased().everyMinutes(15).create();
+  hojaRevisar_();
+  GmailApp.getUserLabelByName(CONFIG.ETIQUETA) || GmailApp.createLabel(CONFIG.ETIQUETA);
+  procesarAlertas();
+}
+
+function procesarAlertas() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30 * 1000)) return;
+  try {
+    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const anuncios = ss.getSheetByName(CONFIG.HOJA_ANUNCIOS);
+    const revisar = hojaRevisar_();
+    const zonas = leerZonas_(ss.getSheetByName(CONFIG.HOJA_ZONAS));
+    const etiqueta = GmailApp.getUserLabelByName(CONFIG.ETIQUETA) || GmailApp.createLabel(CONFIG.ETIQUETA);
+    const indice = indiceAnuncios_(anuncios);
+
+    const query =
+      `to:${CONFIG.ALIAS} from:idealista.pt (subject:"Novo quarto" OR subject:"Desceu o preço") ` +
+      `-label:${CONFIG.ETIQUETA.replace('/', '-')}`;
+    const hilos = GmailApp.search(query, 0, CONFIG.MAX_HILOS_POR_CORRIDA);
+    let nuevas = 0, actualizadas = 0, aRevisar = 0;
+
+    hilos.forEach((hilo) => {
+      hilo.getMessages().forEach((msg) => {
+        const r = parseAlerta({
+          subject: msg.getSubject(),
+          body: msg.getPlainBody(),
+          html: msg.getBody(),
+          date: msg.getDate(),
+        }, zonas);
+        if (!r.ok) {
+          revisar.appendRow([...filaParaHoja_(r.fila), r.motivo, msg.getId()]);
+          aRevisar++;
+          return;
+        }
+        const clave = `${r.adId}|${r.fila.fecha.slice(0, 7)}`;
+        const existente = indice[clave];
+        if (existente) {
+          if (r.tipoAlerta === 'priceDrop') {
+            anuncios.getRange(existente.fila, 4).setValue(r.fila.precio_mes);
+            const notas = anuncios.getRange(existente.fila, 9);
+            notas.setValue(`${notas.getValue()} ${r.fila.notas}`.trim());
+            actualizadas++;
+          }
+          return;
+        }
+        anuncios.appendRow(filaParaHoja_(r.fila));
+        indice[clave] = { fila: anuncios.getLastRow() };
+        nuevas++;
+      });
+      hilo.addLabel(etiqueta);
+      hilo.moveToArchive();
+    });
+
+    limpiarAntiguos_();
+    console.log(`Hilos: ${hilos.length} · nuevas: ${nuevas} · actualizadas: ${actualizadas} · a revisar: ${aRevisar}`);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Lógica pura (sin servicios de Google): se prueba en automation/tests
+// ---------------------------------------------------------------------------
+
+/** Normaliza para comparar: minúsculas, sin tildes, espacios simples. */
+function normalizar(texto) {
+  return String(texto || '')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[\s\-_]+/g, ' ')
+    .trim();
+}
+
+/**
+ * Convierte una alerta en una fila del índice.
+ * @param {{subject: string, body: string, html?: string, date: Date}} alerta
+ * @param {Array<{ciudad: string, zona: string, claves: string[]}>} zonas
+ */
+function parseAlerta(alerta, zonas) {
+  const texto = `${alerta.body || ''}\n${alerta.html || ''}`;
+  const tipoAlerta = /priceDrop|Desceu o pre/i.test(texto + alerta.subject) ? 'priceDrop' : 'newAd';
+  const anunciante = /_professional/.test(texto) ? 'profissional' : /_particular/.test(texto) ? 'particular' : '';
+  const ids = Array.from(new Set((texto.match(/idealista\.pt\/imovel\/(\d+)/g) || []).map((m) => m.match(/\d+$/)[0])));
+  const fecha = Utilities_formatDate(alerta.date);
+
+  const base = {
+    fecha,
+    ciudad: '',
+    zona: '',
+    precio_mes: '',
+    gastos_incluidos: '',
+    tipo: '',
+    fuente: 'idealista',
+    url: ids.length ? `https://www.idealista.pt/imovel/${ids[0]}/` : '',
+    notas: '',
+  };
+
+  // Primera línea del correo: "Quarto na <calle>, <barrio>, <freguesia> 460 €/mês."
+  const cabecera = (alerta.body || '').match(/Quarto (?:n[ao]s?|em) ([^\n]+?)\s+([\d.\s]+)\s*€\/m[eê]s/i);
+  if (!cabecera || !ids.length) {
+    return { ok: false, motivo: 'formato de correo no reconocido', fila: base, tipoAlerta };
+  }
+  const partes = cabecera[1].split(',').map((p) => p.trim()).filter(Boolean);
+  const precio = Number(cabecera[2].replace(/[.\s]/g, ''));
+  const descripcion = (alerta.body || '').split('\n')[1] || (alerta.body || '').slice(cabecera.index, cabecera.index + 600);
+
+  const fila = Object.assign({}, base, { precio_mes: precio });
+  const notas = [];
+  if (anunciante) notas.push(anunciante);
+  const bajada = texto.match(/baixou de\s*([\d.]+)\s*€\s*a\s*([\d.]+)\s*€/i);
+  if (bajada) notas.push(`bajó de ${bajada[1]} €`);
+
+  // Zona: se prueba de la freguesia (último tramo) hacia la calle.
+  const zona = resolverZona(partes, zonas);
+  if (zona) {
+    fila.ciudad = zona.ciudad;
+    fila.zona = zona.zona;
+  }
+
+  // Tipo y gastos a partir de la descripción (es un extracto: si no lo dice, queda vacío).
+  const desc = normalizar(`${cabecera[0]} ${descripcion}`);
+  if (/casa de banho privativa|wc privativo|banho privado|\bsuite\b/.test(desc)) fila.tipo = 'suite';
+  if (/despesas (nao incluidas|a parte|extra)|\+ ?despesas|acresce(m)? despesas/.test(desc)) fila.gastos_incluidos = 'no';
+  else if (/(despesas|contas) incluidas|inclui (as )?(despesas|contas)|tudo incluido/.test(desc)) fila.gastos_incluidos = 'si';
+  fila.notas = notas.join(' · ');
+
+  // Casos que decide la persona.
+  if (ids.length > 1) return { ok: false, motivo: `el correo trae ${ids.length} anuncios; solo se leyó el primero`, fila, tipoAlerta, adId: ids[0] };
+  if (!zona) return { ok: false, motivo: `zona no reconocida: "${partes.slice(-2).join(', ')}"`, fila, tipoAlerta, adId: ids[0] };
+  if (/residencia|coliving|co living|student housing/.test(desc)) return { ok: false, motivo: 'parece residencia o coliving', fila, tipoAlerta, adId: ids[0] };
+  if (/\bcasal\b|duplo|2 pessoas|duas pessoas/.test(desc)) return { ok: false, motivo: 'puede ser para dos personas (duplo)', fila, tipoAlerta, adId: ids[0] };
+  if (!(precio >= 150 && precio <= 2500)) return { ok: false, motivo: `precio fuera de rango: ${precio}`, fila, tipoAlerta, adId: ids[0] };
+
+  return { ok: true, fila, tipoAlerta, adId: ids[0] };
+}
+
+/**
+ * Busca la zona recorriendo los tramos de la dirección desde el final (freguesia → barrio → calle).
+ * Una freguesia agrupada de Porto ("Cedofeita - Santo Ildefonso - Sé…") no decide sola: necesita
+ * que el barrio coincida con algún alias.
+ */
+function resolverZona(partes, zonas) {
+  for (let i = partes.length - 1; i >= 0; i--) {
+    const tramo = normalizar(partes[i]);
+    if (/ - /.test(partes[i]) && /cedofeita|santo ildefonso/.test(tramo)) continue;
+    const z = zonas.find((zona) => zona.claves.includes(tramo));
+    if (z) return z;
+  }
+  return null;
+}
+
+function Utilities_formatDate(date) {
+  const d = new Date(date);
+  const pad = (n) => String(n).padStart(2, '0');
+  // Hora de Lisboa ≈ UTC (±1 h); para el día basta.
+  return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}`;
+}
+
+// ---------------------------------------------------------------------------
+// Ayudantes de hoja y Gmail
+// ---------------------------------------------------------------------------
+
+function leerZonas_(hoja) {
+  return hoja.getDataRange().getValues().slice(1)
+    .filter((r) => r[0] && r[2])
+    .map((r) => ({
+      ciudad: String(r[0]).trim(),
+      zona: String(r[2]).trim(),
+      claves: [r[2], ...String(r[3] || '').split(',')].map(normalizar).filter(Boolean),
+    }));
+}
+
+function indiceAnuncios_(hoja) {
+  const valores = hoja.getDataRange().getValues();
+  const indice = {};
+  valores.slice(1).forEach((r, i) => {
+    const id = String(r[7] || '').match(/imovel\/(\d+)/);
+    if (!id || !r[0]) return;
+    const fecha = r[0] instanceof Date ? Utilities_formatDate(r[0]) : String(r[0]);
+    indice[`${id[1]}|${fecha.slice(0, 7)}`] = { fila: i + 2 };
+  });
+  return indice;
+}
+
+function filaParaHoja_(f) {
+  return COLUMNAS.map((c) => f[c]);
+}
+
+function hojaRevisar_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let hoja = ss.getSheetByName(CONFIG.HOJA_REVISAR);
+  if (!hoja) {
+    hoja = ss.insertSheet(CONFIG.HOJA_REVISAR);
+    hoja.appendRow([...COLUMNAS, 'motivo', 'id_correo']);
+    hoja.setFrozenRows(1);
+    hoja.getRange(1, 1, 1, COLUMNAS.length + 2).setFontWeight('bold');
+  }
+  return hoja;
+}
+
+function limpiarAntiguos_() {
+  const query = `label:${CONFIG.ETIQUETA.replace('/', '-')} older_than:${CONFIG.DIAS_GUARDAR}d`;
+  GmailApp.search(query, 0, 100).forEach((hilo) => hilo.moveToTrash());
+}
+
+// Para los tests en Node.
+if (typeof module !== 'undefined') {
+  module.exports = { parseAlerta, resolverZona, normalizar };
+}

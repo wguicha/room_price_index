@@ -7,9 +7,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "vitest run && npm run test:data",
+    "test": "vitest run && npm run test:data && npm run test:alertas",
     "test:data": "python3 -m unittest discover -s pipeline/tests -t .",
-    "data": "python3 pipeline/build_index.py"
+    "data": "python3 pipeline/build_index.py",
+    "test:alertas": "node --test automation/tests/alertas.test.js"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.1.0",
