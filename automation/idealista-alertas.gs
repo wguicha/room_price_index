@@ -3,7 +3,7 @@
  *
  * Instalación (una sola vez): abre el proyecto en script.google.com, elige la función
  * `instalar` y pulsa Ejecutar. Acepta los permisos (Gmail y Hojas). Desde ahí corre sola
- * cada 15 minutos. Funciona igual pegado dentro de la hoja (Extensiones → Apps Script).
+ * cada hora. Funciona igual pegado dentro de la hoja (Extensiones → Apps Script).
  *
  * Qué hace en cada corrida:
  *   - Lee las alertas "Novo quarto…" y "Desceu o preço…" que llegan a williamalbertoguicha+quartos@gmail.com.
@@ -39,7 +39,7 @@ function instalar() {
   ScriptApp.getProjectTriggers()
     .filter((t) => t.getHandlerFunction() === 'procesarAlertas')
     .forEach((t) => ScriptApp.deleteTrigger(t));
-  ScriptApp.newTrigger('procesarAlertas').timeBased().everyMinutes(15).create();
+  ScriptApp.newTrigger('procesarAlertas').timeBased().everyHours(1).create();
   hojaRevisar_();
   GmailApp.getUserLabelByName(CONFIG.ETIQUETA) || GmailApp.createLabel(CONFIG.ETIQUETA);
   procesarAlertas();
