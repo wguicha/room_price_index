@@ -136,6 +136,47 @@ test('freguesia agrupada de Porto: decide el barrio, o se manda a revisar', () =
   assert.equal(resolverZona(partesDesconocido, ZONAS), null);
 });
 
+// Texto tal como lo entrega getPlainBody() en Apps Script: líneas cortadas a ~76 caracteres.
+const PLAIN = {
+  penha: {
+    subject: 'Novo quarto na tua pesquisa: Quartos na Penha de França!',
+    date: new Date('2026-12-04T14:27:38Z'),
+    body:
+      ' Alertas\nQuarto na Avenida Mouzinho de Albuquerque, 69, Alto de São João - Alto do \nVarejão, Penha de França 350 €/mês. \n<https://www.idealista.pt/imovel/35523570/?utm_campaign=express_newAd_rent_particular>\nOlá William Guicha,\n1 anúncio publicado recentemente com os teus critérios \n<https://www.idealista.pt/imovel/35523570/?utm_link=propertyNewLink>',
+  },
+  santoAntonio: {
+    subject: 'Desceu o preço na tua pesquisa: Quartos em Santo António!',
+    date: new Date('2026-12-04T14:24:26Z'),
+    body:
+      ' Alertas\nQuarto na Rua Luciano Cordeiro, Santa Marta - Campo de Santana, Santo \nAntónio 510 €/mês. RESERVAS E PEDIDOS DE INFORMAÇÃO Para obter informações \ndetalhadas e reservar online, clique abaixo do mapa em “Link Adicional”. \nTERMOS E CONDIÇÕES DE ALOJAMENTO: - Data de Dispon... \n<https://www.idealista.pt/imovel/35376938/?utm_campaign=express_priceDrop_rent_professional>\nOlá William Guicha,\nO preço deste anúncio baixou de 540€ a 510€ \n',
+  },
+  residencia: {
+    subject: 'Desceu o preço na tua pesquisa: Quartos em Arroios!',
+    date: new Date('2026-12-04T14:00:54Z'),
+    body:
+      ' Alertas\nQuarto na Rua de Dona Estefânia, Estefânia, Arroios 525 €/mês. *** \nResidência de Estudantes - Estefânia | Saldanha Inserido em edifício \nresidencial a 5 mins a pé do Saldanha que é o principal centro de comercio \nde Lisboa com todos os transpor... \n<https://www.idealista.pt/imovel/35476551/?utm_campaign=express_priceDrop_rent_professional>\nOlá William Guicha,\nO preço deste anúncio baixou de 600€ a 525€ \n',
+  },
+};
+
+test('getPlainBody: zona partida en dos líneas', () => {
+  const a = parseAlerta(PLAIN.penha, ZONAS);
+  assert.equal(a.ok, true, a.motivo);
+  assert.equal(a.fila.zona, 'Penha de França');
+  assert.equal(a.fila.precio_mes, 350);
+  assert.equal(a.fila.url, 'https://www.idealista.pt/imovel/35523570/');
+  const b = parseAlerta(PLAIN.santoAntonio, ZONAS);
+  assert.equal(b.ok, true, b.motivo);
+  assert.equal(b.fila.zona, 'Santo António');
+  assert.equal(b.fila.precio_mes, 510);
+  assert.equal(b.fila.notas, 'profissional · bajó de 540 €');
+});
+
+test('getPlainBody: la residencia en la segunda línea va a revisar', () => {
+  const r = parseAlerta(PLAIN.residencia, ZONAS);
+  assert.equal(r.ok, false);
+  assert.match(r.motivo, /residencia/);
+});
+
 test('correo sin formato conocido no inventa datos', () => {
   const r = parseAlerta({ subject: 'Bem-vindo ao idealista', body: 'Olá', date: new Date() }, ZONAS);
   assert.equal(r.ok, false);

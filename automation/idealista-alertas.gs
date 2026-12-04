@@ -139,14 +139,19 @@ function parseAlerta(alerta, zonas) {
     notas: '',
   };
 
-  // Primera línea del correo: "Quarto na <calle>, <barrio>, <freguesia> 460 €/mês."
-  const cabecera = (alerta.body || '').match(/Quarto (?:n[ao]s?|em) ([^\n]+?)\s+([\d.\s]+)\s*€\/m[eê]s/i);
+  // Encabezado del correo, antes del primer enlace o del saludo:
+  // "Quarto na <calle>, <barrio>, <freguesia> 460 €/mês. <inicio de la descripción>…"
+  // getPlainBody() de Apps Script corta las líneas a ~76 caracteres: se unen antes de leer.
+  const encabezado = (alerta.body || '')
+    .split(/<https?:|\[[^\]]*\]\(https?:|Olá /)[0]
+    .replace(/\s*\n\s*/g, ' ');
+  const cabecera = encabezado.match(/Quarto (?:n[ao]s?|em) (.+?)\s+(\d[\d.\s]*)\s*€\/m[eê]s/i);
   if (!cabecera || !ids.length) {
     return { ok: false, motivo: 'formato de correo no reconocido', fila: base, tipoAlerta };
   }
   const partes = cabecera[1].split(',').map((p) => p.trim()).filter(Boolean);
   const precio = Number(cabecera[2].replace(/[.\s]/g, ''));
-  const descripcion = (alerta.body || '').split('\n')[1] || (alerta.body || '').slice(cabecera.index, cabecera.index + 600);
+  const descripcion = encabezado.slice(cabecera.index + cabecera[0].length);
 
   const fila = Object.assign({}, base, { precio_mes: precio });
   const notas = [];
