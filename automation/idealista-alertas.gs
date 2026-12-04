@@ -1,10 +1,9 @@
 /**
  * Alertas de Idealista → hoja "Índice quartos – anuncios".
  *
- * Instalación (una sola vez):
- *   1. En la hoja: Extensiones → Apps Script. Borra el contenido y pega este archivo completo.
- *   2. Elige la función `instalar` y pulsa Ejecutar. Acepta los permisos (Gmail y Hojas).
- *   Desde ahí corre sola cada 15 minutos.
+ * Instalación (una sola vez): abre el proyecto en script.google.com, elige la función
+ * `instalar` y pulsa Ejecutar. Acepta los permisos (Gmail y Hojas). Desde ahí corre sola
+ * cada 15 minutos. Funciona igual pegado dentro de la hoja (Extensiones → Apps Script).
  *
  * Qué hace en cada corrida:
  *   - Lee las alertas "Novo quarto…" y "Desceu o preço…" que llegan a williamalbertoguicha+quartos@gmail.com.
@@ -19,6 +18,8 @@
  */
 
 const CONFIG = {
+  // Hoja "Índice quartos – anuncios" en Google Drive.
+  HOJA_ID: '17SATk2qP6uNjKzPFnewIKSyzuS8njG9R9rEzHhBT3BY',
   ALIAS: 'williamalbertoguicha+quartos@gmail.com',
   ETIQUETA: 'quartos-alertas/procesados',
   HOJA_ANUNCIOS: 'anuncios',
@@ -48,7 +49,7 @@ function procesarAlertas() {
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(30 * 1000)) return;
   try {
-    const ss = SpreadsheetApp.getActiveSpreadsheet();
+    const ss = libro_();
     const anuncios = ss.getSheetByName(CONFIG.HOJA_ANUNCIOS);
     const revisar = hojaRevisar_();
     const zonas = leerZonas_(ss.getSheetByName(CONFIG.HOJA_ZONAS));
@@ -203,6 +204,11 @@ function Utilities_formatDate(date) {
 // Ayudantes de hoja y Gmail
 // ---------------------------------------------------------------------------
 
+/** La hoja de anuncios: la del proyecto si el script está dentro de ella, o la de HOJA_ID. */
+function libro_() {
+  return SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById(CONFIG.HOJA_ID);
+}
+
 function leerZonas_(hoja) {
   return hoja.getDataRange().getValues().slice(1)
     .filter((r) => r[0] && r[2])
@@ -230,7 +236,7 @@ function filaParaHoja_(f) {
 }
 
 function hojaRevisar_() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = libro_();
   let hoja = ss.getSheetByName(CONFIG.HOJA_REVISAR);
   if (!hoja) {
     hoja = ss.insertSheet(CONFIG.HOJA_REVISAR);
