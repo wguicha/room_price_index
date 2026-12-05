@@ -31,15 +31,14 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
     const { lang, city } = params;
     const t = getDictionary(lang).index;
     const data = getCityIndex(city);
-    const cityName = CITIES[city].name[lang];
     const month = data.month ? formatMonth(data.month, LOCALES[lang].locale) : '';
     return {
         metadataBase: new URL(SITE_URL),
-        title: fill(t.metaTitle, { city: cityName }),
-        description: fill(t.metaDescription, { city: cityName, month }),
+        title: fill(t.metaTitle, { inCity: CITIES[city].inName[lang] }),
+        description: fill(t.metaDescription, { inCity: CITIES[city].inName[lang], month }),
         alternates: { canonical: `/${lang}/${city}`, languages: hreflangAlternates(`/${city}`) },
         openGraph: {
-            title: fill(t.metaTitle, { city: cityName }),
+            title: fill(t.metaTitle, { inCity: CITIES[city].inName[lang] }),
             url: `/${lang}/${city}`,
             siteName: SITE_NAME,
             locale: LOCALES[lang].locale.replace('-', '_'),
@@ -75,7 +74,7 @@ export default function CityPage({ params }: { params: Params }) {
                 <section className={styles.hero}>
                     <div>
                         <p className={site.eyebrow}>{data.month ? formatMonth(data.month, locale) : cityName}</p>
-                        <h1 className={site.h1}>{fill(t.h1, { city: cityName })}</h1>
+                        <h1 className={site.h1}>{fill(t.h1, { inCity: CITIES[city].inName[lang] })}</h1>
                     </div>
                     {data.median !== null && data.month && (
                         <div className={styles.statTile}>

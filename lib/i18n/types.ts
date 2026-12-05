@@ -17,12 +17,12 @@ export interface Dictionary {
         blurbs: Record<'lisboa' | 'porto', string>;
     };
     index: {
-        /** {city} */
+        /** {inCity} */
         metaTitle: string;
-        /** {city} {month} */
+        /** {inCity} {month} */
         metaDescription: string;
         breadcrumbHome: string;
-        /** {city} */
+        /** {inCity} */
         h1: string;
         heroLabel: string;
         perMonth: string;
@@ -37,7 +37,6 @@ export interface Dictionary {
         colRange: string;
         colMedian: string;
         colN: string;
-        colBills: string;
         legendMedian: string;
         legendRange: string;
         /** {min} */

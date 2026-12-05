@@ -49,9 +49,6 @@ export default function ZoneRanges({ zones, locale, dict }: Props) {
                         <th scope="col" className={styles.num}>
                             {dict.colN}
                         </th>
-                        <th scope="col" className={styles.num}>
-                            {dict.colBills}
-                        </th>
                     </tr>
                 </thead>
                 <tbody>
@@ -83,15 +80,10 @@ export default function ZoneRanges({ zones, locale, dict }: Props) {
                                 </div>
                                 <span className={styles.mobileCaption} aria-hidden="true">
                                     {money(z.p25!)} – {money(z.p75!)} · {z.n} {dict.colN.toLowerCase()}
-                                    {z.billsIncludedShare !== null &&
-                                        ` · ${dict.colBills.toLowerCase()} ${Math.round(z.billsIncludedShare * 100)} %`}
                                 </span>
                             </td>
                             <td className={`${styles.num} ${styles.median}`}>{money(z.median!)}</td>
                             <td className={styles.num}>{z.n}</td>
-                            <td className={styles.num}>
-                                {z.billsIncludedShare === null ? '—' : `${Math.round(z.billsIncludedShare * 100)} %`}
-                            </td>
                         </tr>
                     ))}
                 </tbody>

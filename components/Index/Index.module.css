@@ -387,8 +387,7 @@
         grid-template-columns: 1fr auto;
     }
 
-    .zoneTable td:nth-child(4),
-    .zoneTable td:nth-child(5) {
+    .zoneTable td:nth-child(4) {
         display: none;
     }
 

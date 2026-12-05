@@ -38,3 +38,14 @@ describe('hreflangAlternates', () => {
         expect(hreflangAlternates('/lisboa')['x-default']).toBe('/pt/lisboa');
     });
 });
+
+describe('nombre de ciudad con preposición', () => {
+    it('usa "no Porto" en portugués y "en Oporto" en español', async () => {
+        const { CITIES } = await import('./cities');
+        const { fill } = await import('./priceIndex');
+        expect(fill(getDictionary('pt').index.h1, { inCity: CITIES.porto.inName.pt })).toBe('Quanto custa um quarto no Porto');
+        expect(fill(getDictionary('pt').index.h1, { inCity: CITIES.lisboa.inName.pt })).toBe('Quanto custa um quarto em Lisboa');
+        expect(fill(getDictionary('es').index.h1, { inCity: CITIES.porto.inName.es })).toBe('Cuánto cuesta un quarto en Oporto');
+        expect(fill(getDictionary('en').index.metaTitle, { inCity: CITIES.lisboa.inName.en })).toMatch(/^Room rent in Lisbon by/);
+    });
+});
