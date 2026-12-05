@@ -1,0 +1,401 @@
+.srOnly {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+/* ---------- Encabezado y cifra principal ---------- */
+
+.breadcrumb {
+    padding-top: 24px;
+    font-size: 0.88rem;
+    color: var(--muted);
+}
+
+.breadcrumb a {
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 24px;
+    padding: 28px 0 32px;
+}
+
+.statTile {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 24px;
+    min-width: 260px;
+}
+
+.statLabel {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.statValue {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--ink);
+    margin: 4px 0;
+}
+
+.statValue small {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-left: 4px;
+}
+
+.statSub {
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.statRange {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 0.9rem;
+}
+
+.notice {
+    background: var(--sand);
+    border-radius: 12px;
+    padding: 18px 20px;
+    color: var(--ink);
+}
+
+/* ---------- Tabla de barrios con rangos ---------- */
+
+.ranges {
+    margin: 0;
+}
+
+.legend {
+    display: flex;
+    gap: 20px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+.legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.legendDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--azulejo);
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.legendBar {
+    width: 22px;
+    height: 8px;
+    border-radius: 4px;
+    background: #b9cde6;
+}
+
+.zoneTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.zoneTable th,
+.zoneTable td {
+    padding: 10px 8px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: middle;
+}
+
+.zoneTable thead th {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted);
+    border-bottom: 1px solid #cfc6b6;
+    padding-bottom: 26px;
+}
+
+.zoneTable tbody tr:hover {
+    background: #f1ece3;
+}
+
+.zoneName {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.zoneName small {
+    display: block;
+    font-weight: 400;
+    font-size: 0.78rem;
+    color: var(--muted);
+}
+
+.num {
+    text-align: right !important;
+    white-space: nowrap;
+}
+
+.median {
+    font-weight: 700;
+}
+
+.rangeCol {
+    width: 46%;
+    min-width: 200px;
+    position: relative;
+}
+
+.axis {
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 6px;
+    height: 16px;
+}
+
+.axis span {
+    position: absolute;
+    transform: translateX(-50%);
+    font-size: 0.72rem;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.track {
+    position: relative;
+    height: 20px;
+}
+
+.grid {
+    position: absolute;
+    top: -10px;
+    bottom: -10px;
+    width: 1px;
+    background: #ece6da;
+}
+
+.band {
+    position: absolute;
+    top: 6px;
+    height: 8px;
+    border-radius: 4px;
+    background: #b9cde6;
+}
+
+.dot {
+    position: absolute;
+    top: 3px;
+    width: 14px;
+    height: 14px;
+    margin-left: -7px;
+    border-radius: 50%;
+    background: var(--azulejo);
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.tip {
+    position: absolute;
+    bottom: calc(100% + 6px);
+    transform: translateX(-50%);
+    background: var(--ink);
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.12s;
+}
+
+.zoneTable tbody tr:hover .tip {
+    opacity: 1;
+}
+
+.mobileCaption {
+    display: none;
+}
+
+.pending {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    color: var(--muted);
+}
+
+.pending ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.pending li {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 10px;
+    color: var(--ink);
+}
+
+/* ---------- Tendencia ---------- */
+
+.trend {
+    position: relative;
+    margin: 0;
+    max-width: 720px;
+}
+
+.trend svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.gridLine {
+    stroke: #ece6da;
+    stroke-width: 1;
+}
+
+.axisText {
+    fill: var(--muted);
+    font-size: 12px;
+    font-family: var(--font-body);
+}
+
+.line {
+    fill: none;
+    stroke: var(--azulejo);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.marker {
+    fill: var(--azulejo);
+    stroke: var(--paper);
+    stroke-width: 2;
+}
+
+.crosshair {
+    stroke: #b8b0a2;
+    stroke-width: 1;
+}
+
+.endLabel {
+    fill: var(--ink);
+    font-size: 13px;
+    font-weight: 700;
+    font-family: var(--font-body);
+}
+
+.chartTip {
+    position: absolute;
+    transform: translate(-50%, calc(-100% - 14px));
+    background: var(--ink);
+    color: #fff;
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+}
+
+.chartTip span {
+    opacity: 0.8;
+}
+
+/* ---------- Metodología ---------- */
+
+.method ul {
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.method li {
+    margin-bottom: 6px;
+}
+
+.updated {
+    margin-top: 12px;
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+@media (max-width: 720px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .statTile {
+        min-width: 0;
+    }
+
+    /* En móvil la columna de rango baja a su propia línea bajo el nombre. */
+    .zoneTable thead {
+        display: none;
+    }
+
+    .zoneTable tr {
+        display: grid;
+        grid-template-columns: 1fr auto auto;
+        column-gap: 12px;
+        border-bottom: 1px solid var(--line);
+        padding: 10px 0;
+    }
+
+    .zoneTable th,
+    .zoneTable td {
+        border: 0;
+        padding: 2px 0;
+    }
+
+    .zoneTable .rangeCol {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: auto;
+        min-width: 0;
+        padding: 10px 0 4px;
+    }
+
+    .zoneTable tr {
+        grid-template-columns: 1fr auto;
+    }
+
+    .zoneTable td:nth-child(4),
+    .zoneTable td:nth-child(5) {
+        display: none;
+    }
+
+    .mobileCaption {
+        display: block;
+        margin-top: 8px;
+        font-size: 0.8rem;
+        color: var(--muted);
+    }
+}

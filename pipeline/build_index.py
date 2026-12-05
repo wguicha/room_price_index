@@ -212,7 +212,7 @@ def summarize(prices: list[float]) -> dict:
     return {"n": n, "median": euros(q2), "p25": euros(q1), "p75": euros(q3)}
 
 
-def build_index(listings: list[Listing], zones: dict[str, Zone], generated_at: str) -> dict:
+def build_index(listings: list[Listing], zones: dict[str, Zone], generated_at: str, demo: bool = False) -> dict:
     """Índice del mes más reciente con datos por ciudad, más la tendencia mensual.
 
     Solo cuentan los quartos individuales y suite; los duplos (para dos personas)
@@ -255,6 +255,7 @@ def build_index(listings: list[Listing], zones: dict[str, Zone], generated_at: s
 
     return {
         "generatedAt": generated_at,
+        "demo": demo,
         "minSample": MIN_SAMPLE,
         "currency": "EUR",
         "cities": cities,
@@ -272,6 +273,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--out", type=Path, default=DATA / "precios.json")
     parser.add_argument("--check", action="store_true", help="solo valida, no escribe el JSON")
     parser.add_argument("--strict", action="store_true", help="termina con error si hay filas inválidas")
+    parser.add_argument("--demo", action="store_true", help="marca el índice como datos de demostración")
     args = parser.parse_args(argv)
 
     zones, lookup = load_zones(args.zones)
@@ -281,7 +283,7 @@ def main(argv: list[str] | None = None) -> int:
     for err in report.errors:
         print(f"  ✗ {err}")
 
-    index = build_index(listings, zones, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    index = build_index(listings, zones, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), demo=args.demo)
     for city, data in index["cities"].items():
         published = sum(1 for z in data["zones"] if z["median"] is not None)
         median = f"{data['median']} €" if data["median"] is not None else "sin muestra suficiente"

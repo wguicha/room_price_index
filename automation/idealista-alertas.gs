@@ -81,7 +81,9 @@ function procesarAlertas() {
           if (r.tipoAlerta === 'priceDrop') {
             anuncios.getRange(existente.fila, 4).setValue(r.fila.precio_mes);
             const notas = anuncios.getRange(existente.fila, 9);
-            notas.setValue(`${notas.getValue()} ${r.fila.notas}`.trim());
+            const actuales = String(notas.getValue());
+            // La misma alerta puede llegar dos veces: no repetir la nota.
+            if (!actuales.includes(r.fila.notas)) notas.setValue(`${actuales} ${r.fila.notas}`.trim());
             actualizadas++;
           }
           return;

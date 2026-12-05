@@ -52,3 +52,14 @@ Reglas del índice:
 - Los `duplo` no entran en la mediana (son para dos personas).
 - Precios fuera de 150–2500 €/mes se descartan como error de registro.
 - El mes del índice es el más reciente con datos en cada ciudad.
+
+## Datos de demostración
+
+Para probar la web sin datos reales:
+
+```bash
+python pipeline/make_demo_data.py                                    # data/demo/anuncios-demo.csv (precios inventados)
+python pipeline/build_index.py --demo --listings data/demo/anuncios-demo.csv
+```
+
+El índice queda marcado con `"demo": true`: la web muestra un aviso amarillo y el build de **producción** en Vercel falla a propósito, para que estos datos nunca se publiquen. Antes de pasar a `main`, regenera el índice con los datos reales (`npm run data`).
