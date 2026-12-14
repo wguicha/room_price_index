@@ -55,6 +55,7 @@ function procesarAlertas() {
     const zonas = leerZonas_(ss.getSheetByName(CONFIG.HOJA_ZONAS));
     const etiqueta = GmailApp.getUserLabelByName(CONFIG.ETIQUETA) || GmailApp.createLabel(CONFIG.ETIQUETA);
     const indice = indiceAnuncios_(anuncios);
+    const enRevisar = indiceRevisar_(revisar);
 
     const query =
       `to:${CONFIG.ALIAS} from:idealista.pt (subject:"Novo quarto" OR subject:"Desceu o preço") ` +
@@ -70,12 +71,17 @@ function procesarAlertas() {
           html: msg.getBody(),
           date: msg.getDate(),
         }, zonas);
+        const clave = `${r.adId}|${r.fila.fecha.slice(0, 7)}`;
         if (!r.ok) {
+          // Gmail junta las alertas de una búsqueda en una conversación y la conversación se
+          // relee entera cuando llega un correo nuevo: cada anuncio entra a "revisar" una vez al mes.
+          const k = r.adId ? clave : msg.getId();
+          if (enRevisar[k] || indice[clave]) return;
           revisar.appendRow([...filaParaHoja_(r.fila), r.motivo, msg.getId()]);
+          enRevisar[k] = true;
           aRevisar++;
           return;
         }
-        const clave = `${r.adId}|${r.fila.fecha.slice(0, 7)}`;
         const existente = indice[clave];
         if (existente) {
           if (r.tipoAlerta === 'priceDrop') {
@@ -169,7 +175,8 @@ function parseAlerta(alerta, zonas) {
   }
 
   // Tipo y gastos a partir de la descripción (es un extracto: si no lo dice, queda vacío).
-  const desc = normalizar(`${cabecera[0]} ${descripcion}`);
+  // Solo la descripción: la dirección trae nombres como "Casal Vistoso" (un barrio de Areeiro).
+  const desc = normalizar(descripcion);
   if (/casa de banho privativa|wc privativo|banho privado|\bsuite\b/.test(desc)) fila.tipo = 'suite';
   if (/despesas (nao incluidas|a parte|extra)|\+ ?despesas|acresce(m)? despesas/.test(desc)) fila.gastos_incluidos = 'no';
   else if (/(despesas|contas) incluidas|inclui (as )?(despesas|contas)|tudo incluido/.test(desc)) fila.gastos_incluidos = 'si';
@@ -178,22 +185,30 @@ function parseAlerta(alerta, zonas) {
   // Casos que decide la persona.
   if (ids.length > 1) return { ok: false, motivo: `el correo trae ${ids.length} anuncios; solo se leyó el primero`, fila, tipoAlerta, adId: ids[0] };
   if (!zona) return { ok: false, motivo: `zona no reconocida: "${partes.slice(-2).join(', ')}"`, fila, tipoAlerta, adId: ids[0] };
-  if (/residencia|coliving|co living|student housing/.test(desc)) return { ok: false, motivo: 'parece residencia o coliving', fila, tipoAlerta, adId: ids[0] };
-  if (/\bcasal\b|duplo|2 pessoas|duas pessoas/.test(desc)) return { ok: false, motivo: 'puede ser para dos personas (duplo)', fila, tipoAlerta, adId: ids[0] };
+  if (/residencia|\bresidence\b|coliving|co living|student housing/.test(desc)) return { ok: false, motivo: 'parece residencia o coliving', fila, tipoAlerta, adId: ids[0] };
+  if (esDuplo(desc)) return { ok: false, motivo: 'puede ser para dos personas (duplo)', fila, tipoAlerta, adId: ids[0] };
   if (!(precio >= 150 && precio <= 2500)) return { ok: false, motivo: `precio fuera de rango: ${precio}`, fila, tipoAlerta, adId: ids[0] };
 
   return { ok: true, fila, tipoAlerta, adId: ids[0] };
 }
 
 /**
+ * ¿El anuncio es para dos personas? "Cama de casal" es solo una cama doble y no cuenta.
+ * @param {string} desc descripción ya normalizada
+ */
+function esDuplo(desc) {
+  const sinCama = desc.replace(/cama (de )?casal/g, '');
+  return /\bquarto duplo\b|para (um )?casal\b|para (2|duas) pessoas|(preco|valor|renda) (por|para) (o )?casal|\bcasal\b.{0,25}\d+ ?(€|eur)|\b(2|duas) pessoas\b.{0,25}\d+ ?(€|eur)/.test(sinCama)
+    && !/para (uma )?(so|unica) pessoa|1 pessoa\b/.test(sinCama);
+}
+
+/**
  * Busca la zona recorriendo los tramos de la dirección desde el final (freguesia → barrio → calle).
- * Una freguesia agrupada de Porto ("Cedofeita - Santo Ildefonso - Sé…") no decide sola: necesita
- * que el barrio coincida con algún alias.
+ * La freguesia agrupada del centro de Porto ("Cedofeita - Santo Ildefonso - Sé…") es la zona Centro.
  */
 function resolverZona(partes, zonas) {
   for (let i = partes.length - 1; i >= 0; i--) {
     const tramo = normalizar(partes[i]);
-    if (/ - /.test(partes[i]) && /cedofeita|santo ildefonso/.test(tramo)) continue;
     const z = zonas.find((zona) => zona.claves.includes(tramo));
     if (z) return z;
   }
@@ -254,12 +269,33 @@ function hojaRevisar_() {
   return hoja;
 }
 
+/**
+ * Manda a la papelera los correos procesados con más de DIAS_GUARDAR días, uno por uno: una
+ * conversación puede tener alertas viejas y nuevas, y las nuevas pueden no estar procesadas aún.
+ */
 function limpiarAntiguos_() {
+  const limite = Date.now() - CONFIG.DIAS_GUARDAR * 24 * 3600 * 1000;
   const query = `label:${CONFIG.ETIQUETA.replace('/', '-')} older_than:${CONFIG.DIAS_GUARDAR}d`;
-  GmailApp.search(query, 0, 100).forEach((hilo) => hilo.moveToTrash());
+  GmailApp.search(query, 0, 100).forEach((hilo) => {
+    hilo.getMessages()
+      .filter((m) => !m.isInTrash() && m.getDate().getTime() < limite)
+      .forEach((m) => m.moveToTrash());
+  });
+}
+
+/** Anuncio|mes (o id de correo) de lo que ya está en "revisar". */
+function indiceRevisar_(hoja) {
+  const indice = {};
+  hoja.getDataRange().getValues().slice(1).forEach((r) => {
+    const id = String(r[7] || '').match(/imovel\/(\d+)/);
+    const fecha = r[0] instanceof Date ? Utilities_formatDate(r[0]) : String(r[0] || '');
+    if (id && fecha) indice[`${id[1]}|${fecha.slice(0, 7)}`] = true;
+    if (r[10]) indice[String(r[10])] = true;
+  });
+  return indice;
 }
 
 // Para los tests en Node.
 if (typeof module !== 'undefined') {
-  module.exports = { parseAlerta, resolverZona, normalizar };
+  module.exports = { parseAlerta, resolverZona, normalizar, esDuplo };
 }

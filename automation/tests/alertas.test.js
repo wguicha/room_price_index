@@ -127,13 +127,28 @@ test('gastos y suite a partir de la descripción', () => {
   assert.equal(r.fila.gastos_incluidos, 'si');
 });
 
-test('freguesia agrupada de Porto: decide el barrio, o se manda a revisar', () => {
-  const partesBaixa = ['Rua X', 'Ribeira', 'Cedofeita - Santo Ildefonso - Sé - Miragaia - São Nicolau - Vitória'];
-  assert.equal(resolverZona(partesBaixa, ZONAS).zona, 'Centro Histórico');
-  const partesCed = ['Rua X', 'Cedofeita', 'Cedofeita - Santo Ildefonso - Sé - Miragaia - São Nicolau - Vitória'];
-  assert.equal(resolverZona(partesCed, ZONAS).zona, 'Cedofeita');
-  const partesDesconocido = ['Rua X', 'Barrio raro', 'Cedofeita - Santo Ildefonso - Sé - Miragaia - São Nicolau - Vitória'];
-  assert.equal(resolverZona(partesDesconocido, ZONAS), null);
+test('freguesia agrupada del centro de Porto: va a la zona Centro', () => {
+  const agrupada = 'Cedofeita - Santo Ildefonso - Sé - Miragaia - São Nicolau - Vitória';
+  for (const barrio of ['Ribeira', 'Cedofeita', 'Casa da Música', 'Constituição']) {
+    assert.equal(resolverZona(['Rua X', barrio, agrupada], ZONAS).zona, 'Centro');
+  }
+});
+
+test('duplo: "cama de casal" y el barrio "Casal Vistoso" no cuentan', () => {
+  const { esDuplo } = require('../idealista-alertas.gs');
+  assert.equal(esDuplo(normalizar('O quarto Cama de casal com roupa de cama e toalhas')), false);
+  assert.equal(esDuplo(normalizar('Quarto com cama individual ou de casal ( a escolher), para uma só pessoa.')), false);
+  assert.equal(esDuplo(normalizar('Quarto ideal para casal, 2 roupeiros')), true);
+  assert.equal(esDuplo(normalizar('Confortável quarto duplo interior em apartamento')), true);
+  assert.equal(esDuplo(normalizar('Preço para 2 pessoas 700€')), true);
+  const r = parseAlerta({
+    subject: 'Novo quarto na tua pesquisa: Quartos no Areeiro!',
+    date: new Date('2026-12-10T10:00:00Z'),
+    body: ' Alertas\nQuarto no Praça Bernardo Santareno, 2, Casal Vistoso, Areeiro 750 €/mês. Quarto Principal, Com varanda...\n' +
+      url('express_newAd_rent_particular', 1234),
+  }, ZONAS);
+  assert.equal(r.ok, true, r.motivo);
+  assert.equal(r.fila.zona, 'Areeiro');
 });
 
 // Texto tal como lo entrega getPlainBody() en Apps Script: líneas cortadas a ~76 caracteres.
